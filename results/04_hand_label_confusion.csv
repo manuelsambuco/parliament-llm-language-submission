@@ -1,0 +1,10 @@
+# tool: Claude Code on the web (CLI 2.1.332); model: claude-opus-5-5 (configured and last served, per get_session; effort high); script: src/10_hand_label_agreement.py
+rule_label,manuel_label,n_sample,weighted_estimate_speeches,weighted_share_of_pool
+prepared,prepared,17,1094.5,0.405
+prepared,spontaneous,7,450.7,0.167
+prepared,procedural,0,0,0.000
+prepared,other.unclear,2,128.8,0.048
+spontaneous,prepared,29,342.3,0.127
+spontaneous,spontaneous,40,625.0,0.231
+spontaneous,procedural,0,0,0.000
+spontaneous,other.unclear,5,62.7,0.023

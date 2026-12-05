@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+# Raw reports are committed, gzipped, because cloud containers are wiped after each session.
+data/raw/**/*.html
+data/derived/speaker_lookup.csv
+data/derived/*.csv

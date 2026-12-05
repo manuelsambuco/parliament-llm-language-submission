@@ -1,0 +1,14 @@
+# tool: Claude Code on the web (CLI 2.1.334); model: claude-opus-5-5 (configured and last served, per get_session; effort high); script: src/07_full_build.py
+period,speech_type,n_speeches,n_speakers,n_speeches_main_sample
+pre,prepared,1674,305,439
+pre,spontaneous,921,169,276
+pre,procedural,229,85,67
+pre,other.unclear,261,135,84
+ramp,prepared,834,167,528
+ramp,spontaneous,529,88,347
+ramp,procedural,142,51,120
+ramp,other.unclear,187,76,146
+late,prepared,605,159,363
+late,spontaneous,246,58,161
+late,procedural,169,54,131
+late,other.unclear,168,74,109

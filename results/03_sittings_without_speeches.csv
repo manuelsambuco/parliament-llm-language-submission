@@ -1,0 +1,9 @@
+# tool: Claude Code on the web (CLI 2.1.334); model: claude-opus-5-5 (configured and last served, per get_session; effort high); script: src/08_rule_checks.py
+sitting_id,sitting_date,n_turns,reason
+18-0142,2019-03-15,8,only presiding / government / secretary turns
+18-0474,2021-03-24,0,report not available (missing)
+18-0727,2022-07-19,6,only presiding / government / secretary turns
+18-0728,2022-07-20,9,only presiding / government / secretary turns
+19-0006,2022-11-07,14,only presiding / government / secretary turns
+19-0221,2024-01-04,7,only presiding / government / secretary turns
+19-0591,2026-01-05,6,only presiding / government / secretary turns

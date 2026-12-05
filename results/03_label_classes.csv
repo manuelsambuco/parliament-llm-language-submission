@@ -1,0 +1,239 @@
+# tool: Claude Code on the web (CLI 2.1.334); model: claude-opus-5-5 (configured and last served, per get_session; effort high); script: src/07_full_build.py
+label_kind,label,paren_type,n_turns
+bracket,M5S,group,3613
+bracket,FDI,group,3427
+bracket,PD-IDP,group,2613
+bracket,LEGA,group,2133
+bracket,FI,group,1558
+bracket,PD,group,1361
+bracket,AVS,group,1325
+bracket,FI-PPE,group,498
+bracket,LEU,group,493
+bracket,IV,group,477
+bracket,MISTO,group,460
+bracket,AZ-PER-RE,group,459
+bracket,IV-C-RE,group,415
+bracket,MISTO-L'A.C'È,group,370
+bracket,MISTO-A,group,220
+bracket,MISTO-+EUROPA,group,213
+bracket,NM(N-C-U-I)-M,group,205
+bracket,A-IV-RE,group,204
+bracket,M-NI-USEI-C!-AC,group,181
+bracket,CI,group,180
+bracket,NM(N-C-U-I)M-CP,group,149
+bracket,MISTO-MIN.LING.,group,126
+bracket,MISTO-FNV-F,group,94
+bracket,IV-CR,group,83
+bracket,MISTO-A-+E-RI,group,82
+bracket,MISTO-CD-RI-+E,group,64
+bracket,M-NCI-USEI-R-AC,group,62
+bracket,MISTO-+E-CD,group,59
+bracket,MISTO-MAIE,group,51
+bracket,MISTO-M-PP-RCSE,group,48
+bracket,MISTO-EV-VE,group,46
+bracket,MISTO-NCI-USEI,group,42
+bracket,MISTO-CP-A-PS-A,group,31
+bracket,M-MAIE-PSI-FE,group,28
+bracket,MISTO-CD,group,27
+bracket,MISTO-C!-PP,group,15
+bracket,MISTO-C10VM,group,13
+bracket,MISTO-VI-ICT,group,13
+bracket,MISTO-AVS,group,12
+bracket,MISTO-CD-IE,group,12
+bracket,MISTO-FE-FDV,group,12
+bracket,MISTO-CI,group,11
+bracket,LEU-ART 1-SI,group,10
+bracket,IV-IC'E',group,8
+bracket,M-EUR-MAIE-PSI,group,8
+bracket,MISTO-+EU-SUEU,group,8
+bracket,MISTO-PP-AP-PSI,group,8
+bracket,MISTO-SI-10VM,group,8
+bracket,IPF,group,7
+bracket,M-NM(N-C-U-I)-M,group,7
+bracket,MISTO-AP-PSI,group,5
+bracket,MISTO-PP-AP,group,5
+bracket,MISTO-MAIE-PSI,group,4
+bracket,MISTO-MAIE-SI,group,4
+bracket,IPF-IC,group,2
+italic,Sottosegretario di Stato per la Giustizia,government,304
+italic,Sottosegretaria di Stato per l'Economia e le finanze,government,143
+italic,Presidente del Consiglio dei ministri,government,124
+italic,Sottosegretario di Stato per il Lavoro e le politiche sociali,government,122
+italic,Ministro per i Rapporti con il Parlamento,government,110
+italic,Sottosegretaria di Stato per i Rapporti con il Parlamento,government,85
+italic,Sottosegretario di Stato per la Salute,government,84
+italic,Sottosegretaria di Stato alla Presidenza del Consiglio dei ministri,government,83
+italic,Sottosegretario di Stato per le Imprese e il made in Italy,government,68
+italic,Vice Ministra del Lavoro e delle politiche sociali,government,62
+italic,Sottosegretaria di Stato alla Presidenza del Consiglio dei Ministri,government,60
+italic,Ministro delle Imprese e del made in Italy,government,59
+italic,Ministro della Giustizia,government,57
+italic,Sottosegretario di Stato per l'Economia e le finanze,government,56
+italic,Sottosegretario di Stato per l'Ambiente e la tutela del territorio e del mare,government,53
+italic,Ministra del Lavoro e delle politiche sociali,government,49
+italic,Sottosegretario di Stato alla Presidenza del Consiglio dei Ministri,government,49
+italic,Vice Ministro della Giustizia,government,49
+italic,Ministro dell'Interno,government,48
+italic,Sottosegretario di Stato per l'Interno,government,47
+italic,"Sottosegretaria di Stato per l'Istruzione, l'università e la ricerca",government,44
+italic,Sottosegretario di Stato per l'Ambiente e la sicurezza energetica,government,41
+italic,Sottosegretario di Stato per le Infrastrutture e i trasporti,government,39
+italic,Ministro degli Affari esteri e della cooperazione internazionale,government,37
+italic,Sottosegretaria di Stato per le Imprese e il made in Italy,government,34
+italic,"Sottosegretario di Stato per l'Agricoltura, la sovranità alimentare e le foreste",government,34
+italic,Vice Ministro dello Sviluppo economico,government,33
+italic,Ministro per lo Sport e i giovani,government,32
+italic,Ministro della Salute,government,31
+italic,Presidente del Consiglio dei Ministri,government,31
+italic,Sottosegretaria di Stato per l'Interno,government,31
+italic,Ministro dell'Ambiente e della sicurezza energetica,government,30
+italic,Sottosegretaria di Stato per l'Istruzione e il merito,government,30
+italic,"Ministro dell'Agricoltura, della sovranità alimentare e delle foreste",government,28
+italic,Ministro dell'Economia e delle finanze,government,28
+italic,Sottosegretario di Stato per la Difesa,government,28
+italic,Ministro dello Sviluppo economico,government,27
+italic,Sottosegretario di Stato alla Presidenza del Consiglio dei ministri,government,27
+italic,Ministro delle Infrastrutture e dei trasporti,government,25
+italic,Ministro della Difesa,government,24
+italic,Sottosegretario di Stato per la Cultura,government,24
+italic,Sottosegretario di Stato per le Politiche agricole alimentari e forestali,government,23
+italic,Vice Ministra dell'Ambiente e della sicurezza energetica,government,23
+italic,Ministra dell'Interno,government,21
+italic,Ministra dell'Istruzione,government,21
+italic,Sottosegretario di Stato per i Beni e le attività culturali,government,20
+italic,"Ministra per la Famiglia, la natalità e le pari opportunità",government,18
+italic,Sottosegretaria di Stato per la Giustizia,government,18
+italic,Sottosegretario di Stato per gli Affari esteri e la cooperazione internazionale,government,18
+italic,Ministra per le Pari opportunità e la famiglia,government,17
+italic,"Ministro per gli Affari europei, il PNRR e le politiche di coesione",government,17
+italic,Ministro dell'Istruzione e del merito,government,16
+italic,Ministro per i Rapporti con il Parlamento e la democrazia diretta,government,16
+italic,Ministro per la Protezione civile e le politiche del mare,government,16
+italic,Sottosegretaria di Stato per il Lavoro e le politiche sociali,government,16
+italic,Ministro dell'Università e della ricerca,government,15
+italic,"Ministro per gli Affari europei, il Sud, le politiche di coesione e il PNRR",government,15
+italic,"Sottosegretario di Stato per le Politiche agricole alimentari, forestali e del turismo",government,15
+italic,Ministro del Turismo,government,14
+italic,Ministro della Cultura,government,14
+italic,"Sottosegretaria di Stato per le Politiche agricole alimentari, forestali e del turismo",government,13
+italic,Ministra delle Infrastrutture e dei trasporti,government,12
+italic,Vice Ministro delle Infrastrutture e della mobilità sostenibili,government,12
+italic,Ministra per le Disabilità,government,11
+italic,Ministro per gli Affari europei,government,11
+italic,Ministro per la Pubblica amministrazione,government,11
+italic,Sottosegretaria di Stato per la Cultura,government,11
+italic,Ministra per la Pubblica amministrazione,government,10
+italic,Ministro dell'Istruzione,government,10
+italic,Sottosegretaria di Stato per la Transizione ecologica,government,10
+italic,Sottosegretario di Stato per le Infrastrutture e la mobilità sostenibili,government,10
+italic,Ministro dell'Ambiente e della tutela del territorio e del mare,government,9
+italic,Ministro delle Politiche agricole alimentari e forestali,government,9
+italic,Sottosegretaria di Stato per la Difesa,government,9
+italic,Vice Ministra dell'Economia e delle finanze,government,9
+italic,Ministro della Transizione ecologica,government,8
+italic,Ministra per il Sud e la coesione territoriale,government,7
+italic,Ministro del Lavoro e delle politiche sociali,government,7
+italic,Ministro per gli Affari regionali e le autonomie,government,7
+italic,Sottosegretaria di Stato per la Salute,government,7
+italic,Ministro per il Sud e la coesione territoriale,government,6
+italic,"Sottosegretario di Stato per l'Istruzione, l'università e la ricerca",government,6
+italic,Vice Ministra dello Sviluppo economico,government,6
+italic,Ministra delle Politiche agricole alimentari e forestali,government,4
+italic,Ministra per le Politiche giovanili,government,4
+italic,Sottosegretaria di Stato per gli Affari esteri e la cooperazione internazionale,government,4
+italic,Vice Ministro degli Affari esteri e della cooperazione internazionale,government,4
+italic,Vice Ministro delle Imprese e del made in Italy,government,4
+italic,Vice Ministro delle Infrastrutture e dei trasporti,government,4
+italic,Ministra dell'Università e della ricerca,government,3
+italic,Ministra per le Riforme istituzionali e la semplificazione normativa,government,3
+italic,Ministro delle Infrastrutture e della mobilità sostenibili,government,3
+italic,Vice Ministro  dello Sviluppo economico,government,3
+italic,Ministra per l'Innovazione tecnologica e la digitalizzazione,government,2
+italic,Ministro dello Sviluppo economico e del Lavoro e delle politiche sociali,government,2
+italic,Ministro per i Beni e le attività culturali e per il turismo,government,2
+italic,Sottosegretaria di Stato per i Beni e le attività culturali e per il turismo,government,2
+italic,Sottosegretaria di Stato per lo Sviluppo economico,government,2
+italic,Sottosegretario di Stato per l'Istruzione,government,2
+italic,Sottosegretario di Stato per l'Università e la ricerca,government,2
+italic,Vice Ministra degli Affari esteri e della cooperazione internazionale,government,2
+italic,Vice Ministra dell'Economia e le finanze,government,2
+italic,"Vice Ministro dell'Istruzione, dell'università e della ricerca",government,2
+italic,Ministra  dell'Istruzione,government,1
+italic,Ministra del Turismo,government,1
+italic,Ministra della Difesa,government,1
+italic,Ministra della Giustizia,government,1
+italic,"Ministro delle Politiche agricole alimentari, forestali e del turismo",government,1
+italic,Ministro per le Politiche giovanili e lo sport,government,1
+italic,Sottosegretaria  di Stato per l'Economia e le finanze,government,1
+italic,Sottosegretaria di Stato per l'Ambiente e la sicurezza energetica,government,1
+italic,Sottosegretaria di Stato per l'Istruzione,government,1
+italic,Sottosegretario di Stato per lo Sviluppo economico,government,1
+italic,Vice Ministro dell'Economia e delle finanze,government,1
+italic,Vicepresidente del Consiglio dei ministri,government,1
+italic,Relatore,role,348
+italic,Relatrice,role,346
+italic,Segretario,role,212
+italic,Segretaria,role,117
+italic,Relatore di minoranza,role,96
+italic,Relatrice per la maggioranza,role,53
+italic,Relatore per la maggioranza,role,27
+italic,Relatrice per la VII Commissione,role,25
+italic,Relatore per la II Commissione,role,24
+italic,Relatore per la X Commissione,role,20
+italic,Relatrice di minoranza,role,20
+italic,Relatore per la I Commissione,role,17
+italic,Relatrice per la VIII Commissione,role,16
+italic,Relatrice per la maggioranza per la I Commissione,role,16
+italic,Relatrice per la II Commissione,role,15
+italic,Presidente della V Commissione,role,14
+italic,Relatore per la IX Commissione,role,13
+italic,Relatrice di minoranza per la X Commissione,role,12
+italic,Relatore di minoranza per la I Commissione,role,11
+italic,Relatore di minoranza per la X Commissione,role,11
+italic,Relatore per la V Commissione,role,11
+italic,Relatrice per la XI Commissione,role,10
+italic,Relatrice di minoranza per la IX Commissione,role,9
+italic,Presidente della II Commissione,role,8
+italic,Relatore di minoranza per la IX Commissione,role,8
+italic,Vicepresidente della V Commissione,role,8
+italic,Presidente della IX Commissione,role,7
+italic,Relatrice per la I Commissione,role,7
+italic,Relatore per la maggioranza per la XI Commissione,role,6
+italic,Relatore per la IV Commissione,role,5
+italic,Relatrice per la maggioranza per la X Commissione,role,5
+italic,Presidente della I Commissione,role,4
+italic,Presidente della XII Commissione,role,4
+italic,Relatore per la XII Commissione,role,4
+italic,Relatrice per la IX Commissione,role,4
+italic,Relatrice per la V Commissione,role,4
+italic,Presidente della VII Commissione,role,3
+italic,Relatore per la VIII Commissione,role,3
+italic,Relatrice per la III Commissione,role,3
+italic,Relatrice per la XII Commissione,role,3
+italic,Relatrice per la maggioranza per la II Commissione,role,3
+italic,Relatrice per la maggioranza per la XI Commissione,role,3
+italic,Relatrice per la maggioranza per la XII Commissione,role,3
+italic,Vicepresidente della III Commissione,role,3
+italic,Presidente della X Commissione,role,2
+italic,Presidente della XIV Commissione,role,2
+italic,Questore,role,2
+italic,Relatore per la III Commissione,role,2
+italic,Relatore per la maggioranza per la I Commissione,role,2
+italic,Relatore per la maggioranza per la IX Commissione,role,2
+italic,Relatrice per la IV Commissione,role,2
+italic,Presidente della Commissione parlamentare di inchiesta sulle attività illecite connesse al ciclo dei rifiuti e su illeciti ambientali ad esse correlati,role,1
+italic,Presidente della Giunta delle elezioni,role,1
+italic,Presidente della VIII Commissione,role,1
+italic,Presidente della XIII Commissione,role,1
+italic,Relatore per la VI Commissione,role,1
+italic,Relatore per la maggioranza per I Commissione,role,1
+italic,Relatore per la maggioranza per II Commissione,role,1
+italic,Relatore per la maggioranza per la II Commissione,role,1
+italic,Relatore per la maggioranza per la III Commissione,role,1
+italic,Relatore sul disegno di legge n. 1342-A,role,1
+italic,Relatrice per la I Commissione. (,role,1
+italic,Relatrice per la VI Commissione,role,1
+italic,Vicepresidente della I Commissione,role,1
+italic,Vicepresidente della II Commissione,role,1
+italic,Vicepresidente della XII Commissione,role,1
+italic,Vicepresidente della XIII Commissione,role,1

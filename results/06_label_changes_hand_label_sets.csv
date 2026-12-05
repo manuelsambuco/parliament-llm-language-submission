@@ -1,0 +1,22 @@
+# tool: Claude Code on the web (CLI 2.1.334); model: claude-opus-5-5 (configured and last served, per get_session; effort high); script: src/14_label_changes.py
+set,stratum_v02,n_speeches,n_other_unclear_in_v1,n_step1_later_in_old_file
+"pool (derivation, pre, >= 150 tokens, v0.2 prepared or spontaneous)",row_2.6,538,0,0
+"pool (derivation, pre, >= 150 tokens, v0.2 prepared or spontaneous)",row_2.7,378,0,0
+"pool (derivation, pre, >= 150 tokens, v0.2 prepared or spontaneous)",other_spontaneous,114,109,109
+"pool (derivation, pre, >= 150 tokens, v0.2 prepared or spontaneous)",prepared,1674,0,0
+part 1 (speeches 1-50),row_2.6,12,0,0
+part 1 (speeches 1-50),row_2.7,12,0,0
+part 1 (speeches 1-50),other_spontaneous,13,12,12
+part 1 (speeches 1-50),prepared,13,0,0
+part 2 rows 1-20 (speeches 51-70),row_2.6,5,0,0
+part 2 rows 1-20 (speeches 51-70),row_2.7,5,0,0
+part 2 rows 1-20 (speeches 51-70),other_spontaneous,5,5,5
+part 2 rows 1-20 (speeches 51-70),prepared,5,0,0
+part 2 rows 21-50 (speeches 71-100),row_2.6,7,0,0
+part 2 rows 21-50 (speeches 71-100),row_2.7,7,0,0
+part 2 rows 21-50 (speeches 71-100),other_spontaneous,8,8,8
+part 2 rows 21-50 (speeches 71-100),prepared,8,0,0
+round 2 (50),row_2.6,14,0,0
+round 2 (50),row_2.7,9,0,0
+round 2 (50),other_spontaneous,2,1,1
+round 2 (50),prepared,25,0,0

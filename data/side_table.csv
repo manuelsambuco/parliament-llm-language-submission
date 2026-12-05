@@ -1,0 +1,85 @@
+group_label,government,side,basis,n_turns
+FDI,Conte I,opposition,plan.md: FdI not listed in the Conte I majority (non-Misto group),261
+FI,Conte I,opposition,plan.md: FI not listed in the Conte I majority (non-Misto group),571
+LEGA,Conte I,majority,plan.md: Lega listed in the Conte I majority,114
+LEU,Conte I,opposition,plan.md: LeU not listed in the Conte I majority (non-Misto group),180
+M5S,Conte I,majority,plan.md: M5S listed in the Conte I majority,275
+MISTO,Conte I,,"Misto component, not sure",20
+MISTO-+E-CD,Conte I,,"Misto component, not sure",54
+MISTO-CP-A-PS-A,Conte I,,"Misto component, not sure",29
+MISTO-MAIE,Conte I,,"Left unknown: Merlo was undersecretary in Conte I but said MAIE was not part of the majority (italiachiamaitalia.it); checked by the advisor agent on 2026-11-18 with web sources, delegated by Manuel",14
+MISTO-MAIE-SI,Conte I,,"Misto component, not sure",4
+MISTO-MIN.LING.,Conte I,,"Misto component, not sure",16
+MISTO-NCI-USEI,Conte I,,"Misto component, not sure",23
+MISTO-SI-10VM,Conte I,,"Misto component, not sure",6
+PD,Conte I,opposition,plan.md: PD not listed in the Conte I majority (non-Misto group),686
+FDI,Conte II,opposition,plan.md: FdI not listed in the Conte II majority (non-Misto group),745
+FI,Conte II,opposition,plan.md: FI not listed in the Conte II majority (non-Misto group),567
+IV,Conte II,majority,plan.md: IV listed in the Conte II majority,220
+LEGA,Conte II,opposition,plan.md: Lega not listed in the Conte II majority (non-Misto group),609
+LEU,Conte II,majority,plan.md: LeU listed in the Conte II majority,144
+M-NI-USEI-C!-AC,Conte II,opposition,"Centre-right components (Noi con l'Italia, USEI, Cambiamo!, AdC); Cambiamo! opposed Conte II from the start (agi.it, Sep 2019); checked by the advisor agent on 2026-11-18 with web sources, delegated by Manuel",181
+M5S,Conte II,majority,plan.md: M5S listed in the Conte II majority,398
+MISTO,Conte II,,"Misto component, not sure",83
+MISTO-+E-CD,Conte II,,"Misto component, not sure",5
+MISTO-A-+E-RI,Conte II,,"Misto component, not sure",16
+MISTO-AP-PSI,Conte II,,"Misto component, not sure",5
+MISTO-C10VM,Conte II,,"Misto component, not sure",13
+MISTO-CD-IE,Conte II,,"Misto component, not sure",11
+MISTO-CD-RI-+E,Conte II,,"Misto component, not sure",64
+MISTO-CP-A-PS-A,Conte II,,"Misto component, not sure",2
+MISTO-MAIE,Conte II,majority,"MAIE leader Merlo was undersecretary for foreign affairs in Conte II and backed Conte in the Jan 2021 crisis (esteri.it; open.online, 28 Jan 2021); checked by the advisor agent on 2026-11-18 with web sources, delegated by Manuel",37
+MISTO-MIN.LING.,Conte II,,"Misto component, not sure",45
+MISTO-NCI-USEI,Conte II,,"Misto component, not sure",19
+MISTO-PP-AP,Conte II,,"Misto component, not sure",5
+MISTO-PP-AP-PSI,Conte II,,"Misto component, not sure",8
+MISTO-SI-10VM,Conte II,,"Misto component, not sure",2
+PD,Conte II,majority,plan.md: PD listed in the Conte II majority,332
+CI,Draghi,majority,plan.md: Draghi majority is all groups except FdI (CI),180
+FDI,Draghi,opposition,plan.md: Draghi majority is all groups except FdI,1433
+FI,Draghi,majority,plan.md: Draghi majority is all groups except FdI (FI),420
+IPF,Draghi,majority,plan.md: Draghi majority is all groups except FdI (IPF),7
+IPF-IC,Draghi,majority,plan.md: Draghi majority is all groups except FdI (IPF-IC),2
+IV,Draghi,majority,plan.md: Draghi majority is all groups except FdI (IV),257
+IV-IC'E',Draghi,majority,plan.md: Draghi majority is all groups except FdI (IV),8
+LEGA,Draghi,majority,plan.md: Draghi majority is all groups except FdI (Lega),815
+LEU,Draghi,majority,plan.md: Draghi majority is all groups except FdI (LeU),169
+LEU-ART 1-SI,Draghi,,"Mixed: Sinistra Italiana voted against Draghi, Articolo 1 for; left unknown; checked by the advisor agent on 2026-11-18 with web sources, delegated by Manuel",10
+M-EUR-MAIE-PSI,Draghi,,"Misto component, not sure",8
+M-MAIE-PSI-FE,Draghi,,"Misto component, not sure",28
+M-NCI-USEI-R-AC,Draghi,,"Misto component, not sure",62
+M5S,Draghi,majority,plan.md: Draghi majority is all groups except FdI (M5S),335
+MISTO,Draghi,,"Misto component, not sure",249
+MISTO-A,Draghi,,"Left unknown: the abbreviation could be Alternativa or another component; not verified; checked by the advisor agent on 2026-11-18 with web sources, delegated by Manuel",220
+MISTO-A-+E-RI,Draghi,,"Misto component, not sure",66
+MISTO-C!-PP,Draghi,,"Misto component, not sure",15
+MISTO-CD,Draghi,,"Misto component, not sure",27
+MISTO-CD-IE,Draghi,,"Misto component, not sure",1
+MISTO-CI,Draghi,,"Misto component, not sure",11
+MISTO-EV-VE,Draghi,,"Misto component, not sure",46
+MISTO-FE-FDV,Draghi,,"Misto component, not sure",12
+MISTO-L'A.C'È,Draghi,opposition,"Component founded in Feb 2021 by deputies expelled from M5S for not voting confidence in Draghi; declared opposition (open.online, 23 Feb 2021); checked by the advisor agent on 2026-11-18 with web sources, delegated by Manuel",370
+MISTO-M-PP-RCSE,Draghi,,"Misto component, not sure",48
+MISTO-MAIE-PSI,Draghi,,"Misto component, not sure",4
+MISTO-MIN.LING.,Draghi,,"Misto component, not sure",22
+MISTO-VI-ICT,Draghi,,"Misto component, not sure",13
+PD,Draghi,majority,plan.md: Draghi majority is all groups except FdI (PD),343
+A-IV-RE,Meloni,opposition,plan.md: A-IV-RE not listed in the Meloni majority (non-Misto group),204
+AVS,Meloni,opposition,plan.md: AVS not listed in the Meloni majority (non-Misto group),1325
+AZ-PER-RE,Meloni,opposition,plan.md: AZ-PER-RE not listed in the Meloni majority (non-Misto group),459
+FDI,Meloni,majority,plan.md: FdI listed in the Meloni majority,988
+FI-PPE,Meloni,majority,plan.md: FI listed in the Meloni majority,498
+IV-C-RE,Meloni,opposition,plan.md: IV not listed in the Meloni majority (non-Misto group),415
+IV-CR,Meloni,opposition,plan.md: IV not listed in the Meloni majority (non-Misto group),83
+LEGA,Meloni,majority,plan.md: Lega listed in the Meloni majority,595
+M-NM(N-C-U-I)-M,Meloni,majority,Misto component of Noi Moderati; plan.md lists Noi Moderati as Meloni majority,7
+M5S,Meloni,opposition,plan.md: M5S not listed in the Meloni majority (non-Misto group),2605
+MISTO,Meloni,,"Misto component, not sure",108
+MISTO-+EU-SUEU,Meloni,opposition,"+Europa component (Stati Uniti d'Europa list); +Europa in opposition to Meloni (editorialedomani.it); checked by the advisor agent on 2026-11-18 with web sources, delegated by Manuel",8
+MISTO-+EUROPA,Meloni,opposition,"+Europa announced a vote against confidence in Meloni, 25 Oct 2022 (editorialedomani.it); checked by the advisor agent on 2026-11-18 with web sources, delegated by Manuel",213
+MISTO-AVS,Meloni,opposition,"AVS voted against confidence in Meloni, 25 Oct 2022 (open.online); checked by the advisor agent on 2026-11-18 with web sources, delegated by Manuel",12
+MISTO-FNV-F,Meloni,,"Misto component, not sure",94
+MISTO-MIN.LING.,Meloni,,"Left unknown: SVP abstained on confidence in Meloni (editorialedomani.it); checked by the advisor agent on 2026-11-18 with web sources, delegated by Manuel",43
+NM(N-C-U-I)-M,Meloni,majority,plan.md: Noi Moderati listed in the Meloni majority,205
+NM(N-C-U-I)M-CP,Meloni,majority,plan.md: Noi Moderati listed in the Meloni majority,149
+PD-IDP,Meloni,opposition,plan.md: PD not listed in the Meloni majority (non-Misto group),2613

@@ -1,0 +1,21 @@
+# tool: Claude Code on the web (CLI 2.1.334); model: claude-opus-5-5 (configured and last served, per get_session; effort high); script: src/08_rule_checks.py
+rule,check,result,n_violating,note
+1,speech_id is unique,pass,0,
+2,speaker_id and sitting_id non-empty,pass,0,"turns with non-numeric idPersona dropped before building: 4 (per sitting: results/03_parse_counts.csv, column n_turns_non_numeric_idpersona)"
+3,every sitting_id is in sittings.csv,pass,0,
+4a,sitting_date inside its legislature's dates,pass,0,
+4b,sitting_date equals the list-page date,pass,0,
+5,period matches sitting_date,pass,0,
+6,n_tokens >= 150,pass,0,
+6b,n_tokens equals a recount of \w+ tokens in text (extra check),pass,0,
+7,role = deputy for every speech,pass,0,relatore speeches kept with role deputy: 364
+8,each speaker_id has exactly one half,pass,0,
+9,speech_type is one of the four labels,pass,0,
+10,marker_rate empty or >= 0,pass,0,
+11,"every sampled sitting has >= 1 speech, else listed with a reason",pass (all listed with a reason),7,"sampled sittings without a speech, listed in results/03_sittings_without_speeches.csv"
+12,"no speaker name (full name or surname from the lookup) in any column other than text, stage_directions and phase",pass,0,"speeches with a full name, by column: {}; speeches with a surname token (upper bound, includes surnames that are common words), by column: {'phase': 148, 'stage_directions': 1356}; stage_directions and phase are exempt (names by construction; gitignored derived file)"
+13a,paren_type is one of group / role / government / other.unclear,pass,0,
+13b,every paren_label and role_label is in data/derived/label_classes.csv,pass,0,
+14,speaker_id <-> speaker_key one-to-one in the lookup,pass,0,speech speaker_ids missing from the lookup: 0
+15,speaker_key is numeric,pass,0,
+side,"side is majority / opposition / unknown (extra check, data/README.md)",pass,0,

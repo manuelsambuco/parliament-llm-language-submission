@@ -1,0 +1,202 @@
+﻿rank;word;excess_avg_per1000;share_late_mean_pct;speakers_late_total;top_speaker_share_pct;nb_all_1;nb_all_2;nb_all_3;nb_content_1;nb_content_2;nb_content_3;keep;reason
+1;perché;0,674;80,93;146;6,1;non (8,4%);è (6,2%);il (4,7%);proprio (2,8%);ecco (2,5%);poi (1,2%);yes;
+2;proprio;0,631;47,22;126;7,9;per (10,8%);il (10,0%);perché (9,6%);ieri (1,6%);oggi (1,3%);futuro (1,2%);yes;
+3;intelligenza;0,526;8,25;36;17,4;artificiale (94,2%);l (31,4%);di (24,8%);artificiale (94,2%);umana (1,2%);digitali (0,4%);no;fixed policy phrase: intelligenza artificiale
+4;artificiale;0,52;7,92;34;17,7;intelligenza (98,3%);e (8,6%);che (4,3%);intelligenza (98,3%);deve (3,4%);generativa (2,2%);no;fixed policy phrase: intelligenza artificiale
+5;invece;0,447;43,03;110;8,1;che (16,1%);e (10,2%);di (9,6%);oggi (2,8%);qui (1,9%);no (1,6%);yes;
+6;magistratura;0,421;11,69;59;6,9;della (49,8%);la (25,8%);e (12,1%);giudicante (6,4%);requirente (5,0%);stessa (1,7%);no;topic noun: institution
+7;risorse;0,398;22,28;108;5,4;le (23,9%);di (12,9%);delle (12,7%);pubbliche (5,8%);umane (3,2%);nuove (2,6%);yes;
+8;grazie;0,384;86,54;158;4,1;[proper noun] (70,5%);a (5,0%);signor (4,8%);[proper noun] (70,5%);signor (4,8%);signora (1,8%);no;fixed procedural phrase: grazie Presidente (amendment 5, R1, R2)
+9;riforma;0,371;17,78;84;6,6;una (33,0%);questa (29,1%);la (18,1%);costituzionale (11,8%);[proper noun] (2,9%);fiscale (2,9%);no;topic noun: policy
+10;davvero;0,362;23,09;74;20,6;è (8,8%);che (5,9%);se (4,8%);quindi (2,3%);vogliamo (2,3%);io (1,4%);yes;
+11;cosa;0,352;41,93;113;6,6;che (30,6%);una (22,2%);è (5,5%);altra (2,9%);fa (2,4%);molto (2,4%);yes;
+12;euro;0,323;18,81;98;4,7;di (58,9%);per (15,9%);000 (11,9%);000 (11,9%);200 (3,0%);annui (2,3%);no;number (amendment 5, R5)
+13;spazio;0,307;6,97;42;18,6;lo (27,8%);uno (12,4%);di (11,3%);già (6,2%);pubblico (3,1%);attiene (2,1%);yes;
+14;ecco;0,289;22,68;75;9,8;perché (27,0%);noi (6,1%);io (4,4%);io (4,4%);allora (2,0%);[proper noun] (2,0%);yes;
+15;autonomia;0,269;11,43;67;9,3;l (41,7%);differenziata (18,9%);e (13,5%);differenziata (18,9%);scolastica (2,3%);maggiore (1,9%);yes;
+16;quelle;0,249;30,29;115;6,5;che (20,1%);di (15,3%);a (11,0%);tutte (6,7%);risorse (3,9%);persone (3,7%);yes;
+17;sorteggio;0,249;5,64;27;14,3;il (45,7%);del (19,0%);un (13,3%);secco (4,8%);temperato (4,8%);puro (2,9%);no;topic noun: policy
+18;investimenti;0,243;12,23;70;6,4;gli (26,7%);di (15,1%);e (13,1%);fare (2,4%);privati (2,4%);attrarre (2,0%);yes;
+19;realtà;0,237;25,28;102;11,9;in (52,8%);la (16,9%);è (12,2%);stiamo (1,1%);invece (0,8%);attraverso (0,6%);yes;
+20;misura;0,233;12,16;71;5,2;una (30,2%);la (13,2%);questa (10,4%);alternativa (4,2%);cautelare (2,8%);alcuna (2,4%);yes;
+21;percorso;0,223;12,29;72;6,9;un (48,6%);di (25,7%);il (15,1%);condiviso (2,3%);più (1,8%);quel (1,8%);yes;
+22;semplice;0,221;14,13;67;5,8;e (18,2%);molto (17,5%);un (9,5%);molto (17,5%);più (8,0%);cosa (5,8%);yes;
+23;tasse;0,215;3,21;23;19,3;le (59,0%);delle (18,1%);di (8,4%);più (8,4%);meno (4,8%);locali (3,6%);no;topic noun: policy
+24;carriere;0,214;6,37;44;7,4;delle (74,7%);le (15,7%);dei (6,9%);due (3,2%);significa (2,8%);unificate (1,8%);no;fixed policy phrase: separazione delle carriere
+25;carcere;0,191;5,01;27;15,2;in (37,3%);il (15,8%);di (13,3%);altro (1,3%);italiano (1,3%);nuovo (1,3%);no;topic noun: institution
+26;pubblico;0,19;17,54;98;4,7;ministero (23,2%);servizio (15,2%);il (12,9%);ministero (23,2%);servizio (15,2%);interesse (8,8%);yes;
+27;separazione;0,185;6,86;44;11,1;delle (77,9%);la (48,1%);della (18,3%);cosiddetta (1,0%);già (1,0%);netta (1,0%);no;fixed policy phrase: separazione delle carriere
+28;terapeutico;0,183;1,8;6;32,1;programma (46,4%);e (21,4%);trattamento (21,4%);programma (46,4%);trattamento (21,4%);percorso (14,3%);yes;
+29;significa;0,181;15,51;81;6,4;che (14,9%);non (10,8%);questo (7,5%);cosa (5,8%);difendere (4,1%);investire (3,1%);yes;
+30;potere;0,177;11,96;67;6,4;il (25,9%);di (21,5%);del (19,9%);politico (11,2%);esecutivo (8,8%);giudiziario (7,6%);yes;
+31;soggetti;0,174;9,47;53;15,3;che (27,1%);i (18,1%);di (15,3%);coinvolti (5,6%);altri (3,5%);più (3,5%);yes;
+32;aggiuntivo;0,174;3,67;15;22,6;articolo (74,2%);che (9,7%);chiediamo (9,7%);articolo (74,2%);chiediamo (9,7%);costo (6,5%);no;fixed procedural phrase: articolo aggiuntivo (amendment 5, R2)
+33;disegno;0,172;12,51;67;6,8;di (83,7%);il (29,5%);un (23,2%);più (3,2%);vostro (3,2%);politico (2,1%);no;fixed procedural phrase: disegno di legge (amendment 5, R2)
+34;genere;0,171;11,08;44;10,3;di (54,7%);del (26,5%);questo (12,8%);cioè (1,7%);invece (1,7%);secondo (1,7%);yes;
+35;pubblicità;0,167;2;10;33,3;di (22,2%);e (22,2%);la (18,5%);dare (14,8%);contenuto (3,7%);costi (3,7%);yes;
+36;ambito;0,167;14,11;63;8,6;nell (59,1%);di (21,7%);della (16,2%);sportivo (2,5%);sanitario (1,5%);agricolo (1,0%);yes;
+37;educazione;0,167;6,37;26;26,4;l (31,0%);di (20,7%);all (19,5%);sessuo (13,8%);sessuale (6,9%);affettiva (4,6%);yes;
+38;internazionale;0,164;12,98;85;9,2;diritto (13,0%);e (12,3%);per (7,2%);diritto (13,0%);cooperazione (6,5%);penale (6,5%);yes;
+39;volete;0,155;9,42;39;13,3;che (19,5%);voi (16,8%);non (15,0%);fare (6,2%);far (3,5%);andare (2,7%);no;"excluded by rule: second-person verb form (step 4; addresses the government, tracks the majority/opposition switch)"
+40;contesto;0,154;12,15;71;6,7;un (36,8%);questo (15,3%);nel (13,9%);internazionale (6,7%);europeo (4,3%);quel (3,3%);yes;
+41;locale;0,154;3,79;33;22,3;polizia (56,3%);e (13,6%);pubblico (13,6%);polizia (56,3%);pubblico (13,6%);senza (3,9%);no;fixed policy phrase: polizia locale (amendment 5, R1)
+42;fiscale;0,154;6,73;55;7;pressione (20,9%);e (10,5%);cuneo (9,7%);pressione (20,9%);cuneo (9,7%);riforma (8,1%);yes;
+43;fate;0,153;10,16;41;10,1;voi (15,5%);che (14,7%);lo (14,7%);cosa (5,4%);finta (5,4%);nulla (4,7%);no;"excluded by rule: second-person verb form (step 4; addresses the government, tracks the majority/opposition switch)"
+44;gioco;0,149;6,15;39;9,2;delle (21,1%);il (18,4%);in (18,4%);chiamarlo (2,6%);democratico (2,6%);politico (2,6%);yes;
+45;spesa;0,147;7,87;53;12,2;la (30,7%);di (29,3%);della (17,1%);sanitaria (10,2%);pubblica (6,3%);militare (5,4%);yes;
+46;medio;0,145;6,14;48;10,1;[proper noun] (34,9%);ceto (31,2%);in (13,8%);[proper noun] (34,9%);ceto (31,2%);periodo (5,5%);yes;
+47;dipendenze;0,143;1,76;9;38,5;delle (26,9%);le (26,9%);e (15,4%);altre (7,7%);patologiche (7,7%);sa (7,7%);no;topic noun: sector-specific public problem (amendment 5, R6)
+48;palestinesi;0,142;1,27;7;51,6;i (29,0%);e (12,9%);in (12,9%);profughi (9,7%);civili (6,5%);detenuti (6,5%);no;excluded: idiolect (step 4, fourth amendment)
+49;strutturale;0,141;8,11;52;7,3;e (21,8%);di (12,1%);la (8,1%);piano (7,3%);modo (5,6%);fiscale (4,0%);yes;
+50;azione;0,129;15,46;76;10,4;dell (27,3%);di (24,1%);l (20,1%);penale (16,9%);amministrativa (3,6%);sua (2,8%);yes;
+51;sottosegretaria;0,127;5,49;27;17,2;la (18,4%);signora (17,2%);alla (10,3%);signora (17,2%);[proper noun] (8,0%);[proper noun] (6,9%);no;topic noun: person
+52;reale;0,126;9,41;56;6,1;e (16,0%);è (10,7%);economia (9,2%);economia (9,2%);vita (8,4%);[proper noun] (6,1%);yes;
+53;guardate;0,126;6,23;29;16,2;che (21,6%);e (18,9%);non (8,1%);bene (2,7%);cittadini (2,7%);detto (2,7%);no;"excluded by rule: second-person verb form (step 4; addresses the government, tracks the majority/opposition switch)"
+54;numeri;0,125;11,45;70;7,4;i (40,9%);dei (11,3%);sono (9,9%);parlano (3,0%);freddi (2,0%);alcuni (1,5%);yes;
+55;destra;0,121;6,16;40;7,8;di (25,6%);della (21,1%);la (17,8%);italiana (4,4%);mano (4,4%);fa (2,2%);no;topic noun: institution
+56;sinistra;0,12;6,86;36;15,7;e (38,0%);la (24,1%);della (20,4%);esprimiamo (2,8%);italiana (2,8%);contro (1,9%);no;topic noun: institution
+57;togliere;0,118;3,81;25;23,1;di (17,9%);a (15,4%);la (10,3%);nulla (10,3%);risorse (7,7%);significa (7,7%);yes;
+58;conti;0,116;6,55;55;7,5;dei (49,7%);i (34,2%);pubblici (16,8%);pubblici (16,8%);tutti (1,9%);cosa (1,2%);yes;
+59;rafforzare;0,115;7,9;51;9,4;di (25,5%);la (24,5%);per (19,8%);significa (2,8%);necessario (1,9%);agendo (0,9%);yes;
+60;industriale;0,114;5,89;48;17,5;politica (19,7%);e (13,1%);produzione (12,4%);politica (19,7%);produzione (12,4%);piano (8,8%);yes;
+61;riservato;0,113;1,59;10;55;già (35,0%);a (25,0%);al (15,0%);già (35,0%);canale (5,0%);esclusivamente (5,0%);no;excluded: idiolect (step 4, fourth amendment)
+62;edilizia;0,11;4,8;34;11,6;l (27,4%);penitenziaria (27,4%);di (24,2%);penitenziaria (27,4%);carceraria (10,5%);residenziale (8,4%);yes;
+63;tossicodipendenza;0,109;1,23;4;45;di (70,0%);o (35,0%);e (15,0%);però (5,0%);possa (5,0%);propria (5,0%);no;topic noun: sector-specific public problem (amendment 5, R6)
+64;innovazione;0,108;6,25;40;14,6;e (25,8%);l (22,5%);dell (16,9%);tecnologica (11,2%);digitale (2,2%);bisogno (1,1%);yes;
+65;rischia;0,106;8,26;48;9,3;di (77,8%);che (20,4%);si (13,9%);anzi (2,8%);persona (2,8%);addirittura (1,9%);yes;
+66;continua;0,106;9,21;53;9,4;a (62,5%);ad (15,6%);che (14,1%);ad (15,6%);[proper noun] (8,6%);formazione (2,3%);yes;
+67;sovraffollamento;0,106;3,62;21;16,5;il (41,8%);del (25,3%);di (17,6%);carcerario (14,3%);pari (2,2%);penitenziario (2,2%);no;topic noun: sector-specific public problem (amendment 5, R6)
+68;coerente;0,105;5,26;36;9,5;con (36,5%);e (33,3%);più (14,3%);più (14,3%);rispetto (4,8%);appare (3,2%);yes;
+69;colleghe;0,1;9,37;47;8,3;e (73,1%);onorevoli (18,5%);[proper noun] (18,5%);onorevoli (18,5%);[proper noun] (18,5%);colleghi (5,6%);no;fixed procedural phrase: colleghe e colleghi (amendment 6, R1, R2)
+70;programmi;0,1;4,87;29;8,5;di (38,3%);che (14,9%);ai (12,8%);infrastrutturali (4,3%);progetti (4,3%);specifici (4,3%);yes;
+71;correlazione;0,1;1,02;6;47,6;questa (38,1%);tra (38,1%);della (23,8%);allegata (4,8%);ancora (4,8%);dovrebbe (4,8%);yes;
+72;notizia;0,099;3,13;25;26,8;la (19,5%);della (17,1%);di (17,1%);buona (4,9%);dare (4,9%);unica (4,9%);yes;
+73;contesti;0,099;3,32;23;17,5;in (35,0%);quei (17,5%);nei (12,5%);quei (17,5%);criminali (10,0%);altri (7,5%);yes;
+74;poteri;0,097;8,14;53;7;dei (31,7%);i (28,2%);dello (17,6%);pieni (3,5%);straordinari (3,5%);tre (3,5%);yes;
+75;andava;0,096;4,38;24;16;che (40,0%);a (28,0%);non (10,0%);ad (8,0%);bene (8,0%);affrontato (6,0%);yes;
+76;competitività;0,094;4,24;34;7;la (52,1%);del (19,7%);delle (18,3%);internazionale (4,2%);italiana (2,8%);dice (1,4%);yes;
+77;davanti;0,093;10,53;66;7,9;a (44,1%);abbiamo (11,0%);alla (11,0%);troviamo (7,9%);ad (5,5%);oggi (3,1%);;
+78;chiara;0,092;7,56;54;9,9;e (15,4%);una (14,3%);è (13,2%);molto (8,8%);più (6,6%);risposta (5,5%);;
+79;investimento;0,086;5,59;37;11,1;un (38,9%);di (26,4%);l (12,5%);grande (4,2%);strategico (4,2%);1 (2,8%);;
+80;evento;0,085;4,47;25;12,5;un (46,9%);l (15,6%);che (9,4%);catastrofale (7,8%);ad (4,7%);altrettanto (3,1%);;
+81;vedete;0,085;5,69;26;27,5;perché (25,5%);come (9,8%);la (7,8%);ecco (3,9%);oggi (3,9%);però (3,9%);no;"excluded by rule: second-person verb form (step 4; addresses the government, tracks the majority/opposition switch)"
+82;accompagnare;0,084;2,75;21;13,3;di (20,0%);i (20,0%);per (20,0%);ad (13,3%);poter (6,7%);chiaro (3,3%);;
+83;persino;0,083;5,95;34;19,7;e (10,5%);il (10,5%);la (9,2%);banca (2,6%);detto (2,6%);[proper noun] (2,6%);;
+84;bianco;0,081;3,77;21;23,8;su (59,5%);in (38,1%);che (19,0%);libro (4,8%);assolutamente (2,4%);aumento (2,4%);;
+85;azzardo;0,08;1,06;5;45,5;d (27,3%);che (18,2%);e (18,2%);coinvolge (9,1%);facciamo (9,1%);finanzi (9,1%);;
+86;ceto;0,08;1,56;13;28,6;medio (97,1%);il (40,0%);del (17,1%);medio (97,1%);quale (5,7%);quel (5,7%);;
+87;volontario;0,08;1,32;11;23,7;militare (55,3%);rimpatrio (31,6%);e (28,9%);militare (55,3%);rimpatrio (31,6%);assistito (26,3%);;
+88;accise;0,079;1,48;12;21,9;sulle (37,5%);delle (34,4%);le (12,5%);almeno (3,1%);bisogna (3,1%);decreto (3,1%);;
+89;qua;0,079;5,12;30;7,8;anche (17,6%);a (9,8%);ci (7,8%);stiamo (5,9%);già (3,9%);oggi (3,9%);;
+90;adeguatezza;0,077;1,06;6;58,3;l (41,7%);di (33,3%);all (25,0%);collegata (8,3%);maggiore (8,3%);possa (8,3%);;
+91;membri;0,077;7,82;50;6,5;del (33,6%);i (23,4%);stati (23,4%);togati (5,6%);alcuni (3,7%);[proper noun] (3,7%);;
+92;resta;0,077;6,14;44;8,7;che (13,0%);un (8,7%);non (7,6%);però (4,3%);resta (4,3%);cosa (3,3%);;
+93;suicidi;0,076;3,53;22;22,7;dei (33,3%);di (19,7%);i (18,2%);8 (4,5%);90 (3,0%);genera (3,0%);;
+94;guida;0,075;5,1;41;6,8;linee (40,7%);a (11,9%);alla (11,9%);linee (40,7%);autonoma (3,4%);relative (3,4%);;
+95;cooperazione;0,075;3,55;30;10,2;di (27,6%);la (27,6%);della (23,5%);internazionale (19,4%);economica (5,1%);bilaterale (4,1%);;
+96;beni;0,073;2,96;21;16,4;dei (34,3%);culturali (26,9%);i (17,9%);culturali (26,9%);strumentali (11,9%);essenziali (6,0%);;
+97;dazi;0,072;2,89;26;15;i (30,8%);dei (29,0%);di (15,0%);americani (10,3%);autoimposti (1,9%);doganali (1,9%);;
+98;recupero;0,071;2,67;21;22,5;di (42,5%);il (32,5%);del (25,0%);crediti (5,0%);animali (2,5%);produrre (2,5%);;
+99;tossicodipendente;0,07;1,23;5;54,5;o (36,4%);e (27,3%);è (27,3%);detenuto (18,2%);persona (18,2%);considerato (9,1%);;
+100;medie;0,07;3,03;21;20;e (88,9%);imprese (84,4%);scuole (6,7%);imprese (84,4%);scuole (6,7%);aliquote (2,2%);;
+101;riabilitazione;0,068;1,35;5;42,9;di (50,0%);e (35,7%);del (21,4%);presso (7,1%);quindi (7,1%);tantissimi (7,1%);;
+102;penitenziario;0,068;1,97;12;28,6;sistema (40,0%);istituto (20,0%);italiano (20,0%);sistema (40,0%);istituto (20,0%);italiano (20,0%);;
+103;giudiziario;0,068;5,63;38;8,4;sistema (34,7%);potere (20,0%);e (11,6%);sistema (34,7%);potere (20,0%);ordinamento (10,5%);;
+104;accusa;0,067;3,92;35;14,8;e (33,3%);di (14,8%);l (14,8%);pubblica (9,9%);maggioranza (2,5%);anzi (1,2%);;
+105;moda;0,066;1,15;11;15,8;della (63,2%);e (15,8%);la (15,8%);settore (10,5%);ad (5,3%);già (5,3%);;
+106;social;0,066;3,11;20;19,4;network (36,1%);sui (33,3%);i (25,0%);network (36,1%);canali (5,6%);media (5,6%);;
+107;missione;0,065;2,31;22;36,2;la (37,5%);bilaterale (13,8%);della (13,8%);bilaterale (13,8%);sua (7,5%);[proper noun] (5,0%);;
+108;rimpatrio;0,065;1,6;15;18,2;il (42,4%);di (36,4%);volontario (36,4%);volontario (36,4%);accanto (3,0%);forse (3,0%);;
+109;slogan;0,064;3,95;30;14,9;ma (19,1%);gli (17,0%);degli (10,6%);ambiguità (2,1%);aspettano (2,1%);buono (2,1%);;
+110;acquisto;0,064;4,16;36;6,8;di (47,5%);d (40,7%);l (30,5%);evaporati (1,7%);licenze (1,7%);perso (1,7%);;
+111;carburanti;0,063;2,14;20;20,5;dei (35,9%);sui (33,3%);e (10,3%);caro (5,1%);decreto (5,1%);agricoli (2,6%);;
+112;reali;0,063;5,1;37;8,5;e (12,7%);salari (9,9%);sono (9,9%);salari (9,9%);dati (8,5%);problemi (8,5%);;
+113;narrazione;0,063;2,75;19;21,4;una (50,0%);la (21,4%);che (14,3%);distorta (7,1%);falsa (7,1%);catastrofica (3,6%);;
+114;differenziata;0,062;2,47;23;17,9;autonomia (87,5%);e (10,7%);che (5,4%);autonomia (87,5%);ad (3,6%);deve (3,6%);;
+115;margini;0,061;2,5;20;11,5;di (42,3%);i (23,1%);ai (19,2%);ampi (11,5%);rilevanti (7,7%);ulteriori (7,7%);;
+116;pressione;0,06;4,58;41;11,5;fiscale (69,2%);la (43,6%);della (17,9%);fiscale (69,2%);sotto (3,8%);forte (2,6%);;
+117;rafforza;0,06;3,51;33;12,2;la (44,9%);che (20,4%);non (20,4%);decreto (8,2%);1 (2,0%);[proper noun] (2,0%);;
+118;online;0,059;1,72;9;27,8;perché (16,7%);la (11,1%);resta (11,1%);resta (11,1%);tabellina (11,1%);testate (11,1%);;
+119;uniti;0,058;5,98;44;13,9;stati (97,5%);d (13,9%);e (9,0%);arabi (1,6%);oggi (1,6%);stessi (1,6%);;
+120;carceraria;0,058;2,1;15;28,6;emergenza (33,3%);edilizia (23,8%);situazione (19,0%);emergenza (33,3%);edilizia (23,8%);situazione (19,0%);;
+121;nero;0,057;2,67;19;16,1;su (74,2%);scritto (22,6%);che (9,7%);scritto (22,6%);buco (6,5%);lavoro (6,5%);;
+122;salari;0,057;3,25;26;16,3;i (42,9%);dei (30,6%);e (18,4%);reali (14,3%);bassi (6,1%);significa (4,1%);;
+123;dipendenza;0,056;2,38;14;21,6;la (32,4%);e (18,9%);di (16,2%);alcol (10,8%);energetica (5,4%);crea (2,7%);;
+124;tossicodipendenti;0,055;1,31;5;40;e (33,3%);detenute (20,0%);detenuti (20,0%);detenute (20,0%);detenuti (20,0%);persone (13,3%);;
+125;giornalisti;0,055;1,72;12;30;i (40,0%);che (26,7%);dei (26,7%);amici (3,3%);capaci (3,3%);chiarezza (3,3%);;
+126;ideologico;0,055;3,53;26;10,3;approccio (17,9%);non (12,8%);e (10,3%);approccio (17,9%);pregiudizio (10,3%);scalpo (10,3%);;
+127;carcerarie;0,055;1,31;5;68,4;strutture (73,7%);condizioni (21,1%);certo (10,5%);strutture (73,7%);condizioni (21,1%);certo (10,5%);;
+128;guerre;0,054;2,38;19;18,5;e (25,9%);commerciali (18,5%);le (18,5%);commerciali (18,5%);contemporanee (3,7%);convenzionali (3,7%);;
+129;rilievo;0,053;2,75;20;22,6;di (29,0%);particolare (16,1%);grande (12,9%);particolare (16,1%);grande (12,9%);appropriato (6,5%);;
+130;accompagnamento;0,053;2,09;15;11,1;di (50,0%);l (22,2%);un (22,2%);ad (5,6%);adeguati (5,6%);essenziale (5,6%);;
+131;modelli;0,053;2,87;22;17,9;di (20,5%);e (15,4%);i (15,4%);linguistici (5,1%);nostri (5,1%);nuovi (5,1%);;
+132;alleanza;0,051;3,86;19;28,3;verdi (51,7%);di (28,3%);un (16,7%);verdi (51,7%);atlantica (11,7%);allora (1,7%);;
+133;aggregazione;0,051;1,06;6;25;di (37,5%);l (37,5%);cioè (12,5%);cioè (12,5%);dotati (12,5%);fondiaria (12,5%);;
+134;requisito;0,048;1,19;8;15,4;un (30,8%);di (23,1%);il (23,1%);quale (15,4%);burocratico (7,7%);certamente (7,7%);;
+135;finanziare;0,048;3,28;21;13,5;per (37,8%);a (24,3%);il (10,8%);armi (2,7%);aumenti (2,7%);bisogna (2,7%);;
+136;costruisce;0,046;2,72;25;8,3;si (55,6%);chi (11,1%);la (8,3%);rapporti (5,6%);abbattendo (2,8%);alloggi (2,8%);;
+137;stupefacenti;0,046;1,39;6;52,4;sostanze (52,4%);sugli (23,8%);di (19,0%);sostanze (52,4%);appare (4,8%);due (4,8%);;
+138;capace;0,045;4,33;36;10,7;di (92,9%);e (8,9%);[proper noun] (7,1%);[proper noun] (7,1%);crepa (3,6%);quindi (3,6%);;
+139;nucleare;0,045;2,35;24;10,9;il (20,0%);energia (12,7%);sul (12,7%);energia (12,7%);iraniano (5,5%);programma (5,5%);;
+140;quant;0,043;1,59;6;30,8;altro (100,0%);e (84,6%);di (7,7%);altro (100,0%);;;;
+141;umanità;0,043;3,37;28;11,4;e (36,4%);dell (29,5%);di (20,5%);amava (2,3%);crimini (2,3%);ecco (2,3%);;
+142;ricchi;0,043;1,32;9;50;più (36,4%);i (18,2%);con (13,6%);più (36,4%);super (9,1%);ultra (9,1%);;
+143;comunicati;0,042;1,35;7;30;e (30,0%);i (30,0%);stampa (30,0%);stampa (30,0%);attraverso (10,0%);fare (10,0%);;
+144;rieducativa;0,042;1,56;10;18,8;funzione (37,5%);della (31,2%);finalità (18,8%);funzione (37,5%);finalità (18,8%);ottica (12,5%);;
+145;tensioni;0,042;2,59;25;14,7;le (35,3%);internazionali (23,5%);geopolitiche (20,6%);internazionali (23,5%);geopolitiche (20,6%);genera (5,9%);;
+146;uniforme;0,042;1,68;10;21,4;e (35,7%);diventa (14,3%);in (14,3%);diventa (14,3%);rendere (14,3%);applicazione (7,1%);;
+147;modernizzazione;0,041;1,98;20;16;della (20,0%);la (20,0%);del (16,0%);hardware (4,0%);industriale (4,0%);montagna (4,0%);;
+148;nesso;0,041;1,48;12;28,6;funzionale (32,1%);un (28,6%);il (25,0%);funzionale (32,1%);evidente (21,4%);qualificato (14,3%);;
+149;recidiva;0,041;1,6;10;16;la (40,0%);di (24,0%);e (24,0%);quindi (8,0%);attraverso (4,0%);certifica (4,0%);;
+150;funzionale;0,041;2,76;19;20,5;nesso (23,1%);e (15,4%);è (15,4%);nesso (23,1%);criterio (7,7%);più (5,1%);;
+151;prendendo;0,041;1,96;11;26,7;in (26,7%);state (20,0%);a (13,3%);spunto (13,3%);atto (6,7%);candidatura (6,7%);;
+152;aliquote;0,039;1,44;14;34,3;e (28,6%);le (28,6%);delle (20,0%);[proper noun] (11,4%);tre (11,4%);marginali (5,7%);;
+153;colto;0,039;1,35;12;14,3;hanno (21,4%);aver (14,3%);da (14,3%);aver (14,3%);almeno (7,1%);assolutamente (7,1%);;
+154;limita;0,037;2,47;19;8,3;si (70,8%);a (20,8%);ad (12,5%);ad (12,5%);pesantemente (8,3%);solo (8,3%);;
+155;reinserimento;0,037;1,68;14;23,8;sociale (61,9%);il (33,3%);di (23,8%);sociale (61,9%);corretto (4,8%);lavorativo (4,8%);;
+156;pagando;0,037;1,27;10;23,1;stiamo (30,8%);le (23,1%);stanno (15,4%);stiamo (30,8%);stanno (15,4%);assicurazione (7,7%);;
+157;autonomo;0,037;2,5;20;14,8;e (40,7%);lavoro (25,9%);ordine (22,2%);lavoro (25,9%);ordine (22,2%);lavoratore (7,4%);;
+158;cresce;0,036;2,15;22;16,3;che (16,3%);non (16,3%);e (11,6%);[proper noun] (11,6%);fiducia (4,7%);ogni (4,7%);;
+159;punitivo;0,033;1,56;10;18,8;intento (68,8%);nei (31,2%);della (12,5%);intento (68,8%);senso (12,5%);basta (6,2%);;
+160;addestramento;0,033;1,32;13;26,1;l (34,8%);e (21,7%);di (17,4%);militare (8,7%);attrezzature (4,3%);feroce (4,3%);;
+161;viaggio;0,033;1,48;15;24;di (52,0%);un (24,0%);il (16,0%);autorganizzato (4,0%);mediatori (4,0%);nonché (4,0%);;
+162;beneficiare;0,032;1,44;11;15,4;di (53,8%);dell (15,4%);delle (15,4%);possono (15,4%);potranno (15,4%);potrà (15,4%);;
+163;governa;0,032;2,71;23;10;chi (30,0%);si (23,3%);la (13,3%);oggi (6,7%);67 (3,3%);allora (3,3%);;
+164;intese;0,032;1,32;15;21,2;pre (36,4%);queste (18,2%);delle (9,1%);pre (36,4%);quattro (6,1%);assumono (3,0%);;
+165;drag;0,031;1,11;9;41,7;fiscal (100,0%);che (8,3%);cioè (8,3%);fiscal (100,0%);cioè (8,3%);applausi (4,2%);;
+166;restino;0,031;1,31;9;20;in (30,0%);ampliati (10,0%);che (10,0%);ampliati (10,0%);competitive (10,0%);contrattazione (10,0%);;
+167;insufficienti;0,031;1,85;18;15;e (25,0%);sono (25,0%);rispetto (10,0%);rispetto (10,0%);ancora (5,0%);controlli (5,0%);;
+168;sorte;0,031;2,1;19;11,1;a (55,6%);da (11,1%);per (11,1%);cieca (7,4%);stessa (7,4%);applicative (3,7%);;
+169;fiscal;0,03;1,11;9;41,7;drag (100,0%);il (41,7%);del (29,2%);drag (100,0%);parola (4,2%);quel (4,2%);;
+170;esterna;0,03;1,48;11;17,6;penale (52,9%);proiezione (29,4%);che (11,8%);penale (52,9%);proiezione (29,4%);ecco (11,8%);;
+171;rafforzando;0,029;2,14;19;12,5;e (29,2%);la (16,7%);le (16,7%);così (8,3%);contributi (4,2%);controlli (4,2%);;
+172;pilastro;0,028;2,39;24;14,3;un (31,4%);della (20,0%);il (17,1%);secondo (17,1%);altro (5,7%);europeo (5,7%);;
+173;vulnerabilità;0,028;1,32;12;21,4;la (35,7%);di (28,6%);particolare (28,6%);particolare (28,6%);credo (7,1%);medio (7,1%);;
+174;organizzativo;0,028;1,72;13;11,8;modello (17,6%);carattere (11,8%);che (11,8%);modello (17,6%);carattere (11,8%);tecnico (11,8%);;
+175;legislature;0,027;1,56;12;27,8;tre (33,3%);cinque (22,2%);abbiamo (11,1%);tre (33,3%);cinque (22,2%);altre (11,1%);;
+176;moderati;0,027;1,32;5;35,5;noi (96,8%);abbiamo (6,5%);non (6,5%);sostiene (6,5%);voterà (6,5%);ben (3,2%);;
+177;competitive;0,027;1,07;9;18,2;più (27,3%);e (18,2%);bene (9,1%);più (27,3%);bene (9,1%);connesse (9,1%);;
+178;rigore;0,027;2,4;24;11,1;e (30,6%);con (22,2%);il (22,2%);coniugare (8,3%);istituzionale (5,6%);alto (2,8%);;
+179;ironia;0,027;1,23;9;33,3;di (27,8%);con (22,2%);e (22,2%);sua (11,1%);amara (5,6%);fare (5,6%);;
+180;frammentazione;0,025;1,35;11;15,4;la (53,8%);una (23,1%);del (15,4%);fondiaria (7,7%);grande (7,7%);industriale (7,7%);;
+181;credibile;0,025;2,31;21;13,9;e (30,6%);è (13,9%);[proper noun] (8,3%);[proper noun] (8,3%);nazione (5,6%);alternativa (2,8%);;
+182;pronunciate;0,025;1,27;8;25;parole (50,0%);da (25,0%);dal (25,0%);parole (50,0%);alcuni (8,3%);allarmanti (8,3%);;
+183;americani;0,024;1,36;14;17,4;dazi (47,8%);che (13,0%);digitali (8,7%);dazi (47,8%);digitali (8,7%);interessi (8,7%);;
+184;investono;0,024;1,52;11;14,3;che (71,4%);il (14,3%);in (14,3%);esse (7,1%);insieme (7,1%);massicciamente (7,1%);;
+185;corpi;0,024;1,61;16;20,7;ausiliari (37,9%);dei (27,6%);due (20,7%);ausiliari (37,9%);due (20,7%);idrici (17,2%);;
+186;palestinese;0,023;1,28;11;27,8;popolo (27,8%);stato (16,7%);che (11,1%);popolo (27,8%);comunità (11,1%);israelo (11,1%);;
+187;instabilità;0,022;1,65;17;16,7;e (29,2%);di (16,7%);l (16,7%);forte (8,3%);arrivino (4,2%);conflitti (4,2%);;
+188;postura;0,022;1,07;10;16,7;una (50,0%);la (41,7%);che (16,7%);accondiscendente (8,3%);aggressiva (8,3%);diversa (8,3%);;
+189;aprono;0,021;1,32;12;14,3;si (57,1%);a (21,4%);e (14,3%);appena (7,1%);[proper noun] (7,1%);meccanismi (7,1%);;
+190;requirenti;0,021;1,69;16;11,5;e (73,1%);magistrati (34,6%);funzioni (11,5%);magistrati (34,6%);funzioni (11,5%);completamente (3,8%);;
+191;giudicanti;0,02;1,86;17;11,5;e (73,1%);magistrati (42,3%);funzioni (23,1%);magistrati (42,3%);funzioni (23,1%);altro (3,8%);;
+192;governato;0,019;1,19;13;20;ha (33,3%);da (13,3%);per (13,3%);attraverso (6,7%);domani (6,7%);massimo (6,7%);;
+193;rotte;0,017;1,03;11;20;le (46,7%);commerciali (33,3%);delle (26,7%);commerciali (33,3%);alcune (6,7%);controllate (6,7%);;
+194;gioca;0,017;1,11;11;15,4;si (84,6%);la (23,1%);anche (15,4%);spesso (7,7%);;;;
+195;liberazione;0,017;1,65;15;21,7;anticipata (56,5%);la (39,1%);di (34,8%);anticipata (56,5%);allora (4,3%);nasce (4,3%);;
+196;indebolisce;0,017;1,19;11;18,8;la (43,8%);che (18,8%);l (18,8%);certamente (6,2%);mentre (6,2%);occasioni (6,2%);;
+197;reputazione;0,017;1,19;12;14,3;la (35,7%);di (28,6%);internazionale (21,4%);internazionale (21,4%);personale (14,3%);;;
+198;premierato;0,016;1,4;15;16,7;il (55,6%);a (11,1%);che (11,1%);cosiddetto (11,1%);poi (11,1%);carriere (5,6%);;
+199;ideologiche;0,014;1,49;16;9,5;o (19,0%);che (14,3%);posizioni (14,3%);posizioni (14,3%);divisioni (9,5%);accuse (4,8%);;
+200;colloca;0,013;1,49;14;10,5;si (94,7%);in (15,8%);nel (15,8%);oltre (5,3%);;;;
+201;restituisce;0,012;1,16;11;20;alla (13,3%);che (13,3%);ci (13,3%);restituisce (13,3%);dati (6,7%);diplomatici (6,7%);;

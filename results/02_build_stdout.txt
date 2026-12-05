@@ -1,0 +1,31 @@
+# tool: Claude Code on the web (CLI 2.1.326); model: claude-opus-5-5 (configured and last served, per get_session); script: src/03_build_sample_speeches.py (stdout)
+Turns read: 1046 in 10 sittings
+Merge-count check (expected 149, the count under the previous heading-text rule): 149 -> same
+Steps (totals over the 10 sittings; per sitting in results/02_speech_build_counts.csv):
+  turns: 1046
+  merge A + PRESIDENTE(<30 tokens) + A', same agenda_id: 149 merges (0 cross a phase heading; 3 join parts with different labels) -> rows 1046 -> 748 (each merge removes the PRESIDENTE turn and the second part)
+  drop non-numeric idPersona: 1 -> rows 747
+  exclude presiding: 427 -> rows 320
+  exclude government: 23 -> rows 297
+  exclude Segretario/Segretaria: 8 -> rows 289 (of which relatore speeches kept: 9)
+  drop under 150 tokens: 37 -> speeches 252
+
+(a) a: turns with no phase heading, by agenda-item type: 275 turns
+  order of business, points of order, minutes | turns 128 | PRESIDENTE 68 | others 60 | sittings 7
+  announcements and house business | turns 60 | PRESIDENTE 58 | others 2 | sittings 10
+  end-of-sitting interventions | turns 36 | PRESIDENTE 18 | others 18 | sittings 4
+  opening (before the first agenda item) | turns 24 | PRESIDENTE 16 | others 8 | sittings 9
+  commemoration | turns 12 | PRESIDENTE 6 | others 6 | sittings 1
+  debate on an item | turns 10 | PRESIDENTE 10 | others 0 | sittings 5
+  government communications | turns 3 | PRESIDENTE 2 | others 1 | sittings 1
+  questions (interpellanze / interrogazioni) | turns 1 | PRESIDENTE 1 | others 0 | sittings 1
+  election inside the Chamber | turns 1 | PRESIDENTE 1 | others 0 | sittings 1
+
+(b) b: turns under phase 'Discussione', by kind of item: 178 turns
+  government communications (heading 'Si riprende la discussione.', resolved to the item before it) | turns 125 | PRESIDENTE 62 | others 63 | sittings 1
+  parliamentary document (Doc.) | turns 53 | PRESIDENTE 27 | others 26 | sittings 1
+
+Stage-direction removal, independent recount from raw HTML (per sitting in results/02_stage_direction_check.csv):
+  spans: parser 830, independent 830; sittings where they differ: 0
+  stage-direction tokens: parser 9958, independent 9958; sittings where they differ: 0
+  leftovers after removal: italic segments starting with ')': 0; starting with '(': 0; unclosed spans: 1

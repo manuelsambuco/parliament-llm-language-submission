@@ -1,0 +1,18 @@
+# tool: Claude Code on the web (CLI 2.1.333); model: claude-opus-5-5 (configured and last served, per get_session; effort high); script: src/12_label_drift.py (stdout)
+Check A. Recomputed codebook label differs from speech_type: 0 of 12436 speeches
+Check B. Codebook rows whose speech count differs from results/03_codebook_rows.csv: 0 (rows compared: 23)
+Pool (rows before -> after, reason):
+  role = deputy: 12436 -> 12436
+  half = derivation: 12436 -> 5965
+  period = pre: 5965 -> 3085
+  n_tokens >= 150: 3085 -> 3085
+  labelled prepared or spontaneous (procedural and other.unclear are in no stratum): 3085 -> 2704
+Records: 100 in labelling order; agree: 57
+Per-stratum agreement equals results/04_hand_label_agreement.csv: True
+  block 4 x row_2.7: no speech (cell left out)
+Cells: counts sum to 100 and agreements to the total at every level: True
+Manuel 'prepared' by file: file 1: 26, file 2: 20
+  (a) standardised agreement, file 2 minus file 1: -0.213, permutation p (two-sided) = 0.0938
+  (b) slope of (agree - p_h) on labelling order, per 100 speeches: -0.007, permutation p (two-sided) = 0.9667
+  (c) share Manuel 'prepared' among rule-spontaneous, file 2 minus file 1: -0.027, permutation p (two-sided) = 1.0000
+Wrote results/04_label_drift.csv and results/04_label_drift.md (hand-written reading kept: False)

@@ -1,0 +1,39 @@
+# tool: Claude Code on the web (CLI 2.1.326); model: claude-opus-5-5 (configured and last served, per get_session); script: src/01_download_sample.py --offline (no network; proxy variables unset)
+XVIII: drew months [(2019, 10), (2020, 1), (2020, 3), (2021, 1), (2021, 8)]
+  saved list page data/raw/lists/leg18_2019_10.html.gz
+  leg18 2019-10: 21 sittings with date on list page
+  saved list page data/raw/lists/leg18_2020_01.html.gz
+  leg18 2020-01: 15 sittings with date on list page
+  saved list page data/raw/lists/leg18_2020_03.html.gz
+  leg18 2020-03: 8 sittings with date on list page
+  saved list page data/raw/lists/leg18_2021_01.html.gz
+  leg18 2021-01: 11 sittings with date on list page
+  saved list page data/raw/lists/leg18_2021_08.html.gz
+  leg18 2021-08: 7 sittings with date on list page
+  saved list page data/raw/lists/leg19_2022_10.html.gz
+  saved list page data/raw/lists/leg19_2022_11.html.gz
+XIX: 16 sittings on Oct+Nov 2022 lists; 15 kept after dropping those dated after 2022-11-29 or before 2022-10-13
+Chosen sittings: 10
+  leg18 sed0236 2019-10-10
+  leg18 sed0291 2020-01-20
+  leg18 sed0314 2020-03-03
+  leg18 sed0455 2021-01-22
+  leg18 sed0551 2021-08-01
+  leg19 sed0001 2022-10-13
+  leg19 sed0004 2022-10-25
+  leg19 sed0005 2022-10-26
+  leg19 sed0006 2022-11-07
+  leg19 sed0015 2022-11-29
+Offline check: draw equals the reports in data/raw/leg*/: True (10 drawn, 10 on disk)
+  cached data/raw/leg18/sed0236.html.gz
+  cached data/raw/leg18/sed0291.html.gz
+  cached data/raw/leg18/sed0314.html.gz
+  cached data/raw/leg18/sed0455.html.gz
+  cached data/raw/leg18/sed0551.html.gz
+  cached data/raw/leg19/sed0001.html.gz
+  cached data/raw/leg19/sed0004.html.gz
+  cached data/raw/leg19/sed0005.html.gz
+  cached data/raw/leg19/sed0006.html.gz
+  cached data/raw/leg19/sed0015.html.gz
+Requests made: 0; non-200: 0
+Reports saved: 10 of 10

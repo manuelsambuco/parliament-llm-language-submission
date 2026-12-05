@@ -1,0 +1,10 @@
+# tool: Claude Code on the web (CLI 2.1.334); model: claude-opus-5-5 (configured and last served, per get_session; effort high); script: src/16_check_marker_candidates_v2.py
+closed-class list in the script equals the list in plan.md: True (197 / 197)
+A. tested set equal: True (3827 words)
+A. observed excess_avg, max abs diff over all tested words: 0.00e+00 -> PASS
+B. exceedances equal for 400 of 400 words (201 BH passes + 199 others) in 83 s -> PASS
+C. BH set recomputed equal: True (201 words)
+C. review file holds every BH word, in order (no masked rows expected): True (201 rows)
+C. every flagged word has a hand mark, and only flagged words: True (5 flagged)
+C. rows excluded by rule = words marked yes, all with keep = no: True (4 rows)
+C. no other row has keep or reason filled: True

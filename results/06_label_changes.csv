@@ -1,0 +1,79 @@
+# tool: Claude Code on the web (CLI 2.1.334); model: claude-opus-5-5 (configured and last served, per get_session; effort high); script: src/14_label_changes.py
+old_label_v02,new_label_v1,agenda_type,period,half,n_speeches
+other.unclear,other.unclear,debate on an item,late,derivation,14
+other.unclear,other.unclear,debate on an item,late,test,14
+other.unclear,other.unclear,debate on an item,pre,derivation,24
+other.unclear,other.unclear,debate on an item,pre,test,17
+other.unclear,other.unclear,debate on an item,ramp,derivation,37
+other.unclear,other.unclear,debate on an item,ramp,test,51
+other.unclear,other.unclear,other.unclear,late,derivation,87
+other.unclear,other.unclear,other.unclear,late,test,91
+other.unclear,other.unclear,other.unclear,pre,derivation,128
+other.unclear,other.unclear,other.unclear,pre,test,121
+other.unclear,other.unclear,other.unclear,ramp,derivation,99
+other.unclear,other.unclear,other.unclear,ramp,test,125
+prepared,prepared,announcements and house business,ramp,derivation,5
+prepared,prepared,announcements and house business,ramp,test,3
+prepared,prepared,commemoration,late,derivation,17
+prepared,prepared,commemoration,late,test,19
+prepared,prepared,commemoration,pre,derivation,4
+prepared,prepared,commemoration,pre,test,3
+prepared,prepared,commemoration,ramp,derivation,3
+prepared,prepared,commemoration,ramp,test,3
+prepared,prepared,debate on an item,late,derivation,416
+prepared,prepared,debate on an item,late,test,432
+prepared,prepared,debate on an item,pre,derivation,1063
+prepared,prepared,debate on an item,pre,test,1094
+prepared,prepared,debate on an item,ramp,derivation,588
+prepared,prepared,debate on an item,ramp,test,613
+prepared,prepared,end-of-sitting interventions,late,derivation,70
+prepared,prepared,end-of-sitting interventions,late,test,83
+prepared,prepared,end-of-sitting interventions,pre,derivation,252
+prepared,prepared,end-of-sitting interventions,pre,test,273
+prepared,prepared,end-of-sitting interventions,ramp,derivation,64
+prepared,prepared,end-of-sitting interventions,ramp,test,105
+prepared,prepared,government communications,pre,derivation,25
+prepared,prepared,government communications,pre,test,24
+prepared,prepared,other.unclear,late,derivation,7
+prepared,prepared,other.unclear,late,test,9
+prepared,prepared,other.unclear,pre,derivation,63
+prepared,prepared,other.unclear,pre,test,46
+prepared,prepared,other.unclear,ramp,derivation,32
+prepared,prepared,other.unclear,ramp,test,36
+prepared,prepared,questions (interpellanze / interrogazioni),late,derivation,95
+prepared,prepared,questions (interpellanze / interrogazioni),late,test,135
+prepared,prepared,questions (interpellanze / interrogazioni),pre,derivation,267
+prepared,prepared,questions (interpellanze / interrogazioni),pre,test,263
+prepared,prepared,questions (interpellanze / interrogazioni),ramp,derivation,142
+prepared,prepared,questions (interpellanze / interrogazioni),ramp,test,127
+procedural,procedural,announcements and house business,late,derivation,25
+procedural,procedural,announcements and house business,late,test,11
+procedural,procedural,announcements and house business,pre,derivation,18
+procedural,procedural,announcements and house business,pre,test,24
+procedural,procedural,announcements and house business,ramp,derivation,22
+procedural,procedural,announcements and house business,ramp,test,19
+procedural,procedural,debate on an item,late,derivation,1
+procedural,procedural,debate on an item,late,test,1
+procedural,procedural,debate on an item,pre,derivation,22
+procedural,procedural,debate on an item,pre,test,13
+procedural,procedural,debate on an item,ramp,derivation,6
+procedural,procedural,debate on an item,ramp,test,5
+procedural,procedural,opening (before the first agenda item),pre,test,1
+procedural,procedural,"order of business, points of order, minutes",late,derivation,143
+procedural,procedural,"order of business, points of order, minutes",late,test,176
+procedural,procedural,"order of business, points of order, minutes",pre,derivation,189
+procedural,procedural,"order of business, points of order, minutes",pre,test,195
+procedural,procedural,"order of business, points of order, minutes",ramp,derivation,114
+procedural,procedural,"order of business, points of order, minutes",ramp,test,131
+spontaneous,other.unclear,questions (interpellanze / interrogazioni),late,derivation,67
+spontaneous,other.unclear,questions (interpellanze / interrogazioni),late,test,80
+spontaneous,other.unclear,questions (interpellanze / interrogazioni),pre,derivation,109
+spontaneous,other.unclear,questions (interpellanze / interrogazioni),pre,test,87
+spontaneous,other.unclear,questions (interpellanze / interrogazioni),ramp,derivation,51
+spontaneous,other.unclear,questions (interpellanze / interrogazioni),ramp,test,71
+spontaneous,spontaneous,debate on an item,late,derivation,246
+spontaneous,spontaneous,debate on an item,late,test,416
+spontaneous,spontaneous,debate on an item,pre,derivation,921
+spontaneous,spontaneous,debate on an item,pre,test,937
+spontaneous,spontaneous,debate on an item,ramp,derivation,529
+spontaneous,spontaneous,debate on an item,ramp,test,617

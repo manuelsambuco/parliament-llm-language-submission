@@ -1,0 +1,25 @@
+# tool: Claude Code on the web (CLI 2.1.334); model: claude-opus-5-5 (configured and last served, per get_session; effort high); script: src/07_full_build.py
+step,row,label,n_speeches_before_150_filter,n_final_speeches
+1,step 1 (other.unclear),other.unclear,496,465
+1,step 1 (prepared),prepared,1233,1029
+2,2.0,procedural,1,0
+2,2.1,prepared,2967,2495
+2,2.2,prepared,1500,1416
+2,2.3,prepared,119,105
+2,2.4,prepared,0,0
+2,2.5,spontaneous,61,14
+2,2.6,spontaneous,4796,2234
+2,2.7,spontaneous,2859,1418
+2,2.8,spontaneous,0,0
+2,2.9,procedural,78,48
+2,2.10,prepared,0,0
+2,2.11,prepared,0,0
+2,2.12,prepared,486,439
+3,step 3 (announcements and house business),procedural,124,119
+3,step 3 (commemoration),prepared,51,49
+3,step 3 (end-of-sitting interventions),prepared,936,847
+3,step 3 (government communications),prepared,5,1
+3,step 3 (opening (before the first agenda item)),procedural,4,1
+3,"step 3 (order of business, points of order, minutes)",procedural,1254,948
+4,"step 4 (no phase heading, agenda type not in table)",other.unclear,603,501
+4,step 4 (phase heading matched no row),other.unclear,370,307

@@ -1,0 +1,15 @@
+
+# tool: Claude Code on the web (CLI 2.1.334); model: claude-opus-5-5 (configured and last served, per get_session; effort high); script: src/16_marker_candidates.py (stdout)
+Filter 1, half = derivation (rule 11, plan step 2): 12436 -> 5965 speeches
+Filter 2, speech_type prepared or spontaneous (amendment to step 2): 5965 -> 4809 speeches
+Filter 3, period pre or late (ramp not used by steps 2-3): 4809 -> 3446 speeches
+Speeches by type x year: prepared 2019: 441; prepared 2020: 414; prepared 2021: 451; prepared 2022: 368; prepared 2025: 353; prepared 2026: 252; spontaneous 2019: 253; spontaneous 2020: 202; spontaneous 2021: 227; spontaneous 2022: 239; spontaneous 2025: 180; spontaneous 2026: 66
+Word types in the scored speeches: 51275; containing a digit, not scored (C1): 982; scored: 50293
+C8a: removed as proper nouns (capitalised mid-sentence >= 90%): 4634 of 50293 scored (118 of them would have passed the presence filter); scored words with no mid-sentence occurrence, kept: 188
+C7: presence filter (mean of the two late shares >= 1%): 45659 -> 3981 words
+C8b: lookup name tokens (len >= 2, stop list excluded): 1213; among the 3981 words passing presence: 5 masked, 31 visible as ordinary words (<= 10%); in ranks 1-150: 0 masked, 1 visible
+C5: visible words in ranks 1-150 with a projection clipped to [0, 1] in at least one type: 77
+C9: neighbour cells written as [proper noun]: 25; as [masked: name]: 0
+Wrote labels/marker_review.csv: 150 rows, 14 columns, BOM True, ';', CRLF
+Wrote data/derived/marker_candidates_by_type.csv (gitignored, not printed)
+Wrote results/08_marker_candidates.md

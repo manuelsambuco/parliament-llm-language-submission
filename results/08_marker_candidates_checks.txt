@@ -1,0 +1,18 @@
+# tool: Claude Code on the web (CLI 2.1.334); model: claude-opus-5-5 (configured and last served, per get_session; effort high); script: src/16_check_marker_candidates.py
+## Part A: independent recomputation
+same 150 words in the same order: True
+same set: True
+masked rows equal: 0 0
+excess_avg_pp: max abs diff 4.56e-12 -> PASS
+excess_prepared_pp: max abs diff 3.62e-12 -> PASS
+excess_spontaneous_pp: max abs diff 1.01e-11 -> PASS
+share_late_prepared_pct: max abs diff 0.00e+00 -> PASS
+share_late_spontaneous_pct: max abs diff 0.00e+00 -> PASS
+excess_avg_pp rounded equal: True
+share_late_mean_pct rounded equal: True
+speakers_late_total equal: True | top_speaker_share_pct equal: True
+scored words: 50293 | passed presence: 3981
+## Part B: year labels shuffled within type (seed 20595, 500 draws)
+real: max excess_avg 20.06 pp, 150th 3.72 pp
+shuffled max: median 11.56, p95 16.32, p99 18.21, max 22.54; draws >= real: 3 of 500
+shuffled 150th: median 3.15, p95 4.19, p99 4.62, max 4.71; draws >= real: 88 of 500

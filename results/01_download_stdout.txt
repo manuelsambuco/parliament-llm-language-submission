@@ -1,0 +1,44 @@
+# tool: Claude Code on the web (CLI 2.1.326); model: claude-opus-5-5 (configured and last served, per get_session); script: src/01_download_sample.py (stdout of the single download run, 17 Nov 2026)
+XVIII: drew months [(2019, 10), (2020, 1), (2020, 3), (2021, 1), (2021, 8)]
+  GET https://www.camera.it/leg18/207?annomese=2019%2C10 -> 200 (155858 bytes)
+  leg18 2019-10: 21 sittings with date on list page
+  GET https://www.camera.it/leg18/207?annomese=2020%2C1 -> 200 (117739 bytes)
+  leg18 2020-01: 15 sittings with date on list page
+  GET https://www.camera.it/leg18/207?annomese=2020%2C3 -> 200 (81951 bytes)
+  leg18 2020-03: 8 sittings with date on list page
+  GET https://www.camera.it/leg18/207?annomese=2021%2C1 -> 200 (99688 bytes)
+  leg18 2021-01: 11 sittings with date on list page
+  GET https://www.camera.it/leg18/207?annomese=2021%2C8 -> 200 (72973 bytes)
+  leg18 2021-08: 7 sittings with date on list page
+  GET https://www.camera.it/leg19/207?annomese=2022%2C10 -> 200 (61897 bytes)
+  cached list page leg19 2022-11
+XIX: 16 sittings on Oct+Nov 2022 lists; 15 kept after dropping those dated after 2022-11-29 or before 2022-10-13
+Chosen sittings: 10
+  leg18 sed0236 2019-10-10
+  leg18 sed0291 2020-01-20
+  leg18 sed0314 2020-03-03
+  leg18 sed0455 2021-01-22
+  leg18 sed0551 2021-08-01
+  leg19 sed0001 2022-10-13
+  leg19 sed0004 2022-10-25
+  leg19 sed0005 2022-10-26
+  leg19 sed0006 2022-11-07
+  leg19 sed0015 2022-11-29
+XML check:
+  GET https://documenti.camera.it/leg19/resoconti/assemblea/xml/sed0005/stenografico.xml -> 404 (0 bytes)
+  GET https://documenti.camera.it/leg18/resoconti/assemblea/html/sed0236/stenografico.htm -> 200 (235998 bytes)
+  GET https://documenti.camera.it/leg18/resoconti/assemblea/html/sed0291/stenografico.htm -> 200 (129600 bytes)
+  GET https://documenti.camera.it/leg18/resoconti/assemblea/html/sed0314/stenografico.htm -> 200 (297842 bytes)
+  GET https://documenti.camera.it/leg18/resoconti/assemblea/html/sed0455/stenografico.htm -> 200 (136208 bytes)
+  GET https://documenti.camera.it/leg18/resoconti/assemblea/html/sed0551/stenografico.htm -> 200 (566855 bytes)
+  GET https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0001/stenografico.htm -> 200 (165873 bytes)
+  GET https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0004/stenografico.htm -> 200 (544554 bytes)
+  GET https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0005/stenografico.htm -> 200 (48254 bytes)
+  GET https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0006/stenografico.htm -> 200 (28170 bytes)
+  GET https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0015/stenografico.htm -> 200 (435712 bytes)
+  GET https://dati.camera.it/en/dataset/5315 -> 200 (29529 bytes)
+  links to seduta-19.rdf.zip on dataset page: 1
+  GET https://dati.camera.it/ocd/dump/seduta-19.rdf.zip -> 200 (707376 bytes)
+Requests made: 19; non-200: 1
+XML check: status 404, content-type 'text/html', 0 bytes
+Reports saved: 10 of 10

@@ -1,0 +1,13 @@
+# tool: Claude Code on the web (CLI 2.1.326); model: claude-opus-5-5 (configured and last served, per get_session); script: src/03_build_sample_speeches.py
+question,type,turns,presidente_turns,non_presidente_turns,sittings
+"a: turns with no phase heading, by agenda-item type","order of business, points of order, minutes",128,68,60,7
+"a: turns with no phase heading, by agenda-item type",announcements and house business,60,58,2,10
+"a: turns with no phase heading, by agenda-item type",end-of-sitting interventions,36,18,18,4
+"a: turns with no phase heading, by agenda-item type",opening (before the first agenda item),24,16,8,9
+"a: turns with no phase heading, by agenda-item type",commemoration,12,6,6,1
+"a: turns with no phase heading, by agenda-item type",debate on an item,10,10,0,5
+"a: turns with no phase heading, by agenda-item type",government communications,3,2,1,1
+"a: turns with no phase heading, by agenda-item type",questions (interpellanze / interrogazioni),1,1,0,1
+"a: turns with no phase heading, by agenda-item type",election inside the Chamber,1,1,0,1
+"b: turns under phase 'Discussione', by kind of item","government communications (heading 'Si riprende la discussione.', resolved to the item before it)",125,62,63,1
+"b: turns under phase 'Discussione', by kind of item",parliamentary document (Doc.),53,27,26,1

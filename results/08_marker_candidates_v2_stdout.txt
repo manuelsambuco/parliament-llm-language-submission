@@ -1,0 +1,15 @@
+
+# tool: Claude Code on the web (CLI 2.1.334); model: claude-opus-5-5 (configured and last served, per get_session; effort high); script: src/16_marker_candidates_v2.py (stdout)
+Filter 1, half = derivation (rule 11): 12436 -> 5965 speeches
+Filter 2, speech_type prepared or spontaneous: 5965 -> 4809 speeches
+Filter 3, period pre or late: 4809 -> 3446 speeches
+Token count per speech equal to n_tokens: 3446 of 3446 (denominator = all \w+ tokens)
+Word types: 51275; with a digit, not scored: 982; scored: 50293; closed-class excluded: 193 (list size 197); proper nouns removed: 4634; presence filter: 45466 -> 3827 words tested
+Permutation test: 100000 draws (seed 20595, years shuffled within type) in 307 s
+Benjamini-Hochberg q = 0.05: 201 of 3827 pass; for reference, p < 0.01: 352 (about 38 expected by chance if no word rose); smallest attainable p: 1.00e-05; words at the smallest p: 35
+Candidates (BH pass): 201; in the review file: 201; masked as names: 0 (0 in the file); lookup tokens visible as ordinary words in the file: 2
+Second-person flags among the 201 visible candidates: 5; marked yes by hand and excluded by rule: 4
+Neighbour cells written [proper noun]: 23; [masked: name]: 0
+Wrote labels/marker_review.csv: 201 rows, 14 columns
+Wrote data/derived/marker_candidates_by_type.csv and data/derived/marker_v2_tested.csv (gitignored, not printed)
+Wrote results/08_marker_candidates_v2.md

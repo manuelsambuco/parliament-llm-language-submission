@@ -1,0 +1,17 @@
+# tool: Claude Code on the web (CLI 2.1.337); model: claude-opus-5-5 (configured and last served, per get_session; effort high); run 2 offline rebuild: stdout of 'uv run --offline python src/05_*.py' (the script's own header line below names the session that wrote the script). Exit code of src/04: 1, because report 18-0474 is missing (known since phase 3, results/03_build_report.md); src/05 and src/07: 0. After the rebuild, git status showed no change to any committed file.
+# tool: Claude Code on the web (CLI 2.1.327); model: claude-opus-5-5 (configured and last served, per get_session; effort high); script: src/05_full_parse.py (stdout)
+Step 4a. Parse. Frame sittings: 1352; sampled: 310; sampled with a report on disk: 309 (missing: 1)
+  sittings parsed: 309; turns: 57033
+  sittings with no date found in the report header: 0 []
+  sittings whose report date differs from the list-page date: 0 []
+  sittings with 0 turns: 0 []
+  n_presidente_turns: 30872
+  n_turns_no_link: 0
+  n_turns_non_numeric_idpersona: 4
+  n_turns_link_legislature_differs: 0
+  n_orphan_continuation_paragraphs: 14
+  n_stage_directions: 41273
+  turns: 57033 = intervento paragraphs: 57033 -> equal
+  stage directions: spans with no matching ')' (removed to end of paragraph): 16 (326 tokens); leftover italic segments starting with ')': 4, with '(': 0
+  label kinds: {'none': 30911, 'italic': 4553, 'bracket': 21569}
+  distinct speaker keys (numeric idPersona): 912; written to data/derived/speaker_lookup.csv (not printed)

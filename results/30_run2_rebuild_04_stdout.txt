@@ -1,0 +1,144 @@
+# tool: Claude Code on the web (CLI 2.1.337); model: claude-opus-5-5 (configured and last served, per get_session; effort high); run 2 offline rebuild: stdout of 'uv run --offline python src/04_*.py --offline' (the script's own header line below names the session that wrote the script). Exit code of src/04: 1, because report 18-0474 is missing (known since phase 3, results/03_build_report.md); src/05 and src/07: 0. After the rebuild, git status showed no change to any committed file.
+# tool: Claude Code on the web (CLI 2.1.326); model: claude-opus-5-5 (configured and last served, per get_session); script: src/04_full_download.py (stdout)
+Mode: offline; pause before each request: 2.0 s
+Step 1. List pages needed: 94; already in data/raw/lists/: 94; to fetch: 0
+  saved list page data/raw/lists/leg18_2019_01.html.gz
+  saved list page data/raw/lists/leg18_2019_02.html.gz
+  saved list page data/raw/lists/leg18_2019_03.html.gz
+  saved list page data/raw/lists/leg18_2019_04.html.gz
+  saved list page data/raw/lists/leg18_2019_05.html.gz
+  saved list page data/raw/lists/leg18_2019_06.html.gz
+  saved list page data/raw/lists/leg18_2019_07.html.gz
+  saved list page data/raw/lists/leg18_2019_08.html.gz
+  saved list page data/raw/lists/leg18_2019_09.html.gz
+  saved list page data/raw/lists/leg18_2019_10.html.gz
+  saved list page data/raw/lists/leg18_2019_11.html.gz
+  saved list page data/raw/lists/leg18_2019_12.html.gz
+  saved list page data/raw/lists/leg18_2020_01.html.gz
+  saved list page data/raw/lists/leg18_2020_02.html.gz
+  saved list page data/raw/lists/leg18_2020_03.html.gz
+  saved list page data/raw/lists/leg18_2020_04.html.gz
+  saved list page data/raw/lists/leg18_2020_05.html.gz
+  saved list page data/raw/lists/leg18_2020_06.html.gz
+  saved list page data/raw/lists/leg18_2020_07.html.gz
+  saved list page data/raw/lists/leg18_2020_08.html.gz
+  saved list page data/raw/lists/leg18_2020_09.html.gz
+  saved list page data/raw/lists/leg18_2020_10.html.gz
+  saved list page data/raw/lists/leg18_2020_11.html.gz
+  saved list page data/raw/lists/leg18_2020_12.html.gz
+  saved list page data/raw/lists/leg18_2021_01.html.gz
+  saved list page data/raw/lists/leg18_2021_02.html.gz
+  saved list page data/raw/lists/leg18_2021_03.html.gz
+  saved list page data/raw/lists/leg18_2021_04.html.gz
+  saved list page data/raw/lists/leg18_2021_05.html.gz
+  saved list page data/raw/lists/leg18_2021_06.html.gz
+  saved list page data/raw/lists/leg18_2021_07.html.gz
+  saved list page data/raw/lists/leg18_2021_08.html.gz
+  saved list page data/raw/lists/leg18_2021_09.html.gz
+  saved list page data/raw/lists/leg18_2021_10.html.gz
+  saved list page data/raw/lists/leg18_2021_11.html.gz
+  saved list page data/raw/lists/leg18_2021_12.html.gz
+  saved list page data/raw/lists/leg18_2022_01.html.gz
+  saved list page data/raw/lists/leg18_2022_02.html.gz
+  saved list page data/raw/lists/leg18_2022_03.html.gz
+  saved list page data/raw/lists/leg18_2022_04.html.gz
+  saved list page data/raw/lists/leg18_2022_05.html.gz
+  saved list page data/raw/lists/leg18_2022_06.html.gz
+  saved list page data/raw/lists/leg18_2022_07.html.gz
+  saved list page data/raw/lists/leg18_2022_08.html.gz
+  saved list page data/raw/lists/leg18_2022_09.html.gz
+  saved list page data/raw/lists/leg18_2022_10.html.gz
+  saved list page data/raw/lists/leg19_2022_10.html.gz
+  saved list page data/raw/lists/leg19_2022_11.html.gz
+  saved list page data/raw/lists/leg19_2022_12.html.gz
+  saved list page data/raw/lists/leg19_2023_01.html.gz
+  saved list page data/raw/lists/leg19_2023_02.html.gz
+  saved list page data/raw/lists/leg19_2023_03.html.gz
+  saved list page data/raw/lists/leg19_2023_04.html.gz
+  saved list page data/raw/lists/leg19_2023_05.html.gz
+  saved list page data/raw/lists/leg19_2023_06.html.gz
+  saved list page data/raw/lists/leg19_2023_07.html.gz
+  saved list page data/raw/lists/leg19_2023_08.html.gz
+  saved list page data/raw/lists/leg19_2023_09.html.gz
+  saved list page data/raw/lists/leg19_2023_10.html.gz
+  saved list page data/raw/lists/leg19_2023_11.html.gz
+  saved list page data/raw/lists/leg19_2023_12.html.gz
+  saved list page data/raw/lists/leg19_2024_01.html.gz
+  saved list page data/raw/lists/leg19_2024_02.html.gz
+  saved list page data/raw/lists/leg19_2024_03.html.gz
+  saved list page data/raw/lists/leg19_2024_04.html.gz
+  saved list page data/raw/lists/leg19_2024_05.html.gz
+  saved list page data/raw/lists/leg19_2024_06.html.gz
+  saved list page data/raw/lists/leg19_2024_07.html.gz
+  saved list page data/raw/lists/leg19_2024_08.html.gz
+  saved list page data/raw/lists/leg19_2024_09.html.gz
+  saved list page data/raw/lists/leg19_2024_10.html.gz
+  saved list page data/raw/lists/leg19_2024_11.html.gz
+  saved list page data/raw/lists/leg19_2024_12.html.gz
+  saved list page data/raw/lists/leg19_2025_01.html.gz
+  saved list page data/raw/lists/leg19_2025_02.html.gz
+  saved list page data/raw/lists/leg19_2025_03.html.gz
+  saved list page data/raw/lists/leg19_2025_04.html.gz
+  saved list page data/raw/lists/leg19_2025_05.html.gz
+  saved list page data/raw/lists/leg19_2025_06.html.gz
+  saved list page data/raw/lists/leg19_2025_07.html.gz
+  saved list page data/raw/lists/leg19_2025_08.html.gz
+  saved list page data/raw/lists/leg19_2025_09.html.gz
+  saved list page data/raw/lists/leg19_2025_10.html.gz
+  saved list page data/raw/lists/leg19_2025_11.html.gz
+  saved list page data/raw/lists/leg19_2025_12.html.gz
+  saved list page data/raw/lists/leg19_2026_01.html.gz
+  saved list page data/raw/lists/leg19_2026_02.html.gz
+  saved list page data/raw/lists/leg19_2026_03.html.gz
+  saved list page data/raw/lists/leg19_2026_04.html.gz
+  saved list page data/raw/lists/leg19_2026_05.html.gz
+  saved list page data/raw/lists/leg19_2026_06.html.gz
+  saved list page data/raw/lists/leg19_2026_07.html.gz
+  saved list page data/raw/lists/leg19_2026_08.html.gz
+  saved list page data/raw/lists/leg19_2026_09.html.gz
+List pages available: 94 of 94; failed: 0 []
+Step 2. Sampling frame
+  distinct sittings on all list pages (by legislature and number): 1352
+  sittings listed on more than one month's page: 0
+  sittings with more than one date across pages: 0 (earliest kept)
+  cross-check: 'sedNNNN' references on list pages with no ePub date (summed over pages): 6
+  keep sittings dated 2019-01-01 - 2026-09-30: 1352 -> 1352 (dropped 0 outside the study window)
+  sittings dated outside their legislature: 0 []
+  quarters with sittings: 31; expected 2019Q1-2026Q3: 31; missing: []
+  sampled: 310 sittings; quarters with fewer than 10 available: []
+    2019Q1: available 46, sampled 10
+    2019Q2: available 47, sampled 10
+    2019Q3: available 30, sampled 10
+    2019Q4: available 53, sampled 10
+    2020Q1: available 39, sampled 10
+    2020Q2: available 43, sampled 10
+    2020Q3: available 37, sampled 10
+    2020Q4: available 45, sampled 10
+    2021Q1: available 32, sampled 10
+    2021Q2: available 55, sampled 10
+    2021Q3: available 38, sampled 10
+    2021Q4: available 52, sampled 10
+    2022Q1: available 46, sampled 10
+    2022Q2: available 49, sampled 10
+    2022Q3: available 23, sampled 10
+    2022Q4: available 29, sampled 10
+    2023Q1: available 51, sampled 10
+    2023Q2: available 51, sampled 10
+    2023Q3: available 37, sampled 10
+    2023Q4: available 52, sampled 10
+    2024Q1: available 51, sampled 10
+    2024Q2: available 43, sampled 10
+    2024Q3: available 42, sampled 10
+    2024Q4: available 46, sampled 10
+    2025Q1: available 57, sampled 10
+    2025Q2: available 42, sampled 10
+    2025Q3: available 38, sampled 10
+    2025Q4: available 51, sampled 10
+    2026Q1: available 47, sampled 10
+    2026Q2: available 47, sampled 10
+    2026Q3: available 33, sampled 10
+Step 3. Reports
+  sampled reports: 310; already in data/raw: 309; to fetch: 1
+  report status: {'cached': 309, 'missing': 1}; failed or missing: [(18, '0474')]
+  requests made this run: 0 (cumulative rows in data/derived/download_log.csv)
+  wrote data/derived/sittings.csv (1352 rows) and results/03_sample_frame.csv (31 rows)

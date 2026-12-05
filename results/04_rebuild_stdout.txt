@@ -1,0 +1,67 @@
+# tool: Claude Code on the web (CLI 2.1.332); model: claude-opus-5-5 (configured and last served, per get_session; effort high); run of src/07_full_build.py, src/08_rule_checks.py, src/09_hand_label_sample.py --check on 2026-11-30 (codebook v1 draft: Step 2 rows unchanged from v0.2; the header lines below name the session that last edited each script)
+
+# tool: Claude Code on the web (CLI 2.1.327); model: claude-opus-5-5 (configured and last served, per get_session; effort high); script: src/07_full_build.py (stdout)
+Step 4b. Build speeches. Turns read: 57033 in 309 sittings
+  turns: 57033
+  merge A + PRESIDENTE(<30 tokens) + A', same agenda_id: 5578 merges (0 cross a phase heading; 42 join parts with different labels) -> rows 57033 -> 45877
+  drop non-numeric idPersona: 4 -> rows 45873
+  exclude presiding (link text PRESIDENTE): 25294 -> rows 20579
+  exclude government (italic role classed government): 2307 -> rows 18272
+  exclude Segretario/Segretaria: 329 -> rows 17943
+  of these, relatore speeches kept (italic role starting 'Relat'): 930
+  group assignment (deputy speeches before the 150-token filter): {'own bracket label': 16960, 'nearest turn in another sitting': 608, 'no bracket-labelled turn of the same deputy in the same legislature: group empty': 26, 'nearest turn in the same sitting': 349}
+  side (draft side table, provisional): majority [side table] 6146; opposition [side table] 10582; unknown [no group] 26; unknown [side empty in side table] 1189
+  speech_type, deputy speeches before the 150-token filter (deciding step | label | n): step 1 | prepared | 1233; step 1 | spontaneous | 496; step 2 | prepared | 5072; step 2 | procedural | 79; step 2 | spontaneous | 7716; step 3 | prepared | 992; step 3 | procedural | 1382; step 4 | other.unclear | 973
+  check: deputy speeches with a phase heading (not question items) whose step 2 row would differ if the raw heading were searched instead of the normalised one: 40
+  check: speeches labelled by row 2.6 only because 'articol' occurs inside 'particol...': 0
+  drop deputy speeches under 150 tokens: 5507 -> speeches 12436
+  speeches.csv: 12436 speeches, 796 speakers; halves (speakers): {'derivation': 400, 'test': 396}
+  speeches by period: {'pre': 6183, 'ramp': 3598, 'late': 2655}
+  speeches by speech_type: {'prepared': 6381, 'spontaneous': 4131, 'other.unclear': 808, 'procedural': 1116}
+  speeches by side: {'opposition': 7339, 'majority': 4215, 'unknown': 882}
+  main sample (>=1 speech in pre and in late): 188 speakers, 6091 speeches; by half (speakers): {'derivation': 95, 'test': 93}
+  sampled sittings with no final speech: 6 (listed with reasons in results/03_rule_checks.csv)
+Codebook v0.2 rows (row | label | final speeches | before the 150-token filter): step 1 (prepared) | prepared | 1029 | 1233; step 1 (spontaneous) | spontaneous | 465 | 496; 2.0 | procedural | 0 | 1; 2.1 | prepared | 2495 | 2967; 2.2 | prepared | 1416 | 1500; 2.3 | prepared | 105 | 119; 2.4 | prepared | 0 | 0; 2.5 | spontaneous | 14 | 61; 2.6 | spontaneous | 2234 | 4796; 2.7 | spontaneous | 1418 | 2859; 2.8 | spontaneous | 0 | 0; 2.9 | procedural | 48 | 78; 2.10 | prepared | 0 | 0; 2.11 | prepared | 0 | 0; 2.12 | prepared | 439 | 486; step 3 (announcements and house business) | procedural | 119 | 124; step 3 (commemoration) | prepared | 49 | 51; step 3 (end-of-sitting interventions) | prepared | 847 | 936; step 3 (government communications) | prepared | 1 | 5; step 3 (opening (before the first agenda item)) | procedural | 1 | 4; step 3 (order of business, points of order, minutes) | procedural | 948 | 1254; step 4 (no phase heading, agenda type not in table) | other.unclear | 501 | 603; step 4 (phase heading matched no row) | other.unclear | 307 | 370
+  final speeches still other.unclear: 808; of which under a phase heading that matched no row: 307 speeches under 9 distinct normalised phase headings; with no phase heading: 501 speeches under 2 distinct agenda types
+  final speeches whose label changed from codebook v0.1 to v0.2: 5477; by (v0.1 -> v0.2): other.unclear -> prepared 1798; other.unclear -> procedural 46; other.unclear -> spontaneous 3633
+Label classes: 237 distinct (kind, label, class); masked in results for a name token: 0; by class: {('bracket', 'group'): 55, ('italic', 'government'): 115, ('italic', 'role'): 67}
+Step 6. Unmapped: 11 rows, 808 final speeches labelled other.unclear by step 4; masked phase-heading speeches: 0; speeches under question items: 1494 (of which with a question-title heading: 1494)
+  agenda items typed other.unclear with >=1 final speech: 110 items, 844 speeches
+Step 8. Power check (derivation half, speeches >= 150 tokens): 5965 speeches; table in results/03_power_check.csv
+Step 9. Hand-label input: pool = 3085 derivation-half pre-period speeches; drawn 150 (random.Random(20595).sample, then shuffled); latest sitting date in the draw <= 2022-11-29: True
+  labels/hand_labels_input.csv exists: NOT rewritten. Its speech_id column (in order) equals the draw: True; ids in the file: 150; ids not in the draw: 0; ids of the draw missing from the file: 0
+
+# tool: Claude Code on the web (CLI 2.1.327); model: claude-opus-5-5 (configured and last served, per get_session; effort high); script: src/08_rule_checks.py (stdout)
+Step 5. Rule checks on 12436 speeches
+  rule 1: pass (0 violating) 
+  rule 2: pass (0 violating) turns with non-numeric idPersona dropped before building: 4 (per sitting: results/03_parse_counts.csv, column n_turns_non_numeric_idpersona)
+  rule 3: pass (0 violating) 
+  rule 4a: pass (0 violating) 
+  rule 4b: pass (0 violating) 
+  rule 5: pass (0 violating) 
+  rule 6: pass (0 violating) 
+  rule 6b: pass (0 violating) 
+  rule 7: pass (0 violating) relatore speeches kept with role deputy: 364
+  rule 8: pass (0 violating) 
+  rule 9: pass (0 violating) 
+  rule 10: pass (0 violating) 
+  rule 11: 7 sampled sittings without a speech, each listed with a reason
+  rule 12: pass (0 violating) speeches with a full name, by column: {}; speeches with a surname token (upper bound, includes surnames that are common words), by column: {'phase': 148, 'stage_directions': 1356}; stage_directions and phase are exempt (names by construction; gitignored derived file)
+  rule 13a: pass (0 violating) 
+  rule 13b: pass (0 violating) 
+  rule 14: pass (0 violating) speech speaker_ids missing from the lookup: 0
+  rule 15: pass (0 violating) 
+  rule side: pass (0 violating) 
+# tool: Claude Code on the web (CLI 2.1.328); model: claude-opus-5-5 (configured and last served, per get_session; effort high); script: src/09_hand_label_sample.py (stdout)
+Check A. Recomputed codebook label differs from speech_type: 0 of 12436 speeches
+Check B. Codebook rows whose speech count differs from results/03_codebook_rows.csv: 0 (rows compared: 23)
+Pool (rows before -> after, reason):
+  role = deputy: 12436 -> 12436
+  half = derivation: 12436 -> 5965
+  period = pre: 5965 -> 3085
+  n_tokens >= 150: 3085 -> 3085
+  labelled prepared or spontaneous (procedural and other.unclear are in no stratum): 3085 -> 2704
+Draw: part 1 50 speeches, part 2 50 speeches, overlap 0; quotas met in each part: True
+Check: labels/hand_labels_50.csv exists, not rewritten; speech_id column (in order) equals the draw: True; ids in the file: 50
+Check: labels/hand_labels_50_part2.csv exists, not rewritten; speech_id column (in order) equals the draw: True; ids in the file: 50
+--check: both files equal the draw: True

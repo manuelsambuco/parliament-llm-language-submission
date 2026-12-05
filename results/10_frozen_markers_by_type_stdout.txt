@@ -1,0 +1,6 @@
+# tool: Claude Code on the web (CLI 2.1.335); model: claude-opus-5-5 (configured and last served, per get_session; effort medium); script: src/18_frozen_markers_by_type.py (stdout)
+regenerated labels/marker_review.csv vs 445b79a: rows 201 vs 201; matching (rank, word): 201; mismatches: 0
+data/derived/marker_candidates_by_type.csv vs 445b79a: rows 201 vs 201; matching (rank, word): 201; mismatches: 0
+SHA-256 data/derived/marker_v2_tested.csv: 6f7763ab1d1ab6851e39d617c1a5738c89fbfb6111ee385f6bf108d47f19ffd1; starts with 6f7763ab: True
+frozen words in plan.md at HEAD: 50; found in the by-type file at the same rank: 50
+Wrote results/10_frozen_markers_by_type.csv: 50 rows, 15 columns (values not printed)

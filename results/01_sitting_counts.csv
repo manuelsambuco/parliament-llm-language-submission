@@ -1,0 +1,12 @@
+# tool: Claude Code on the web (CLI 2.1.326); model: claude-opus-5-5 (configured and last served, per get_session); script: src/02_parse_sample.py
+sitting_id,date_list_page,date_in_report,n_turns,n_intervento_paragraphs,n_distinct_speakers_all,n_distinct_speakers_excl_presidente,n_presidente_turns,n_turns_no_bracket_label,n_turns_no_bracket_label_excl_presidente,n_turns_italic_role,n_turns_no_link,n_turns_no_valid_idpersona,n_tokens,n_stage_directions,n_tokens_stage_directions,n_resume_after_short_presidente,n_orphan_continuation_paragraphs
+18-0236,2019-10-10,2019-10-10,119,119,31,30,64,77,13,12,0,1,25670,95,848,18,0
+18-0291,2020-01-20,2020-01-20,33,33,14,13,20,23,3,3,0,0,16464,8,70,0,0
+18-0314,2020-03-03,2020-03-03,85,85,35,33,46,50,4,4,0,0,37618,41,409,3,0
+18-0455,2021-01-22,2021-01-22,54,54,13,12,31,39,8,8,0,0,14191,14,75,0,0
+18-0551,2021-08-01,2021-08-01,380,380,61,59,196,211,15,14,0,0,57971,165,1385,82,0
+19-0001,2022-10-13,2022-10-13,21,21,2,0,21,21,0,0,0,0,8783,46,254,0,0
+19-0004,2022-10-25,2022-10-25,187,187,51,50,96,100,4,3,0,0,59722,379,6275,36,0
+19-0005,2022-10-26,2022-10-26,14,14,4,2,12,13,1,1,0,0,2271,8,46,0,0
+19-0006,2022-11-07,2022-11-07,14,14,2,1,13,14,1,1,0,0,1743,5,34,0,0
+19-0015,2022-11-29,2022-11-29,139,139,49,47,77,84,7,6,0,0,51956,69,562,10,0

@@ -1,0 +1,14 @@
+# tool: Claude Code on the web (CLI 2.1.334); model: claude-opus-5-5 (configured and last served, per get_session; effort high); script: src/07_full_build.py
+kind,value,n_speeches,n_sittings,label_given
+agenda type (no phase heading),other.unclear,389,56,other.unclear
+phase heading,Interventi,262,24,other.unclear
+agenda type (no phase heading),debate on an item,112,21,other.unclear
+phase heading,Parere del Governo,20,4,other.unclear
+phase heading,Esame di una questione sospensiva,6,1,other.unclear
+phase heading,Intervento e parere del Governo,6,1,other.unclear
+phase heading,Esame delle proposte di principi e criteri direttivi,5,1,other.unclear
+phase heading,Esame,4,1,other.unclear
+phase heading,Ripresa esame delle proposte emendative accantonate,2,1,other.unclear
+phase heading,Esame delle proposte di princìpi e criteri direttivi,1,1,other.unclear
+phase heading,Esame di un ordine del giorno,1,1,other.unclear
+"phase headings under question items (question titles, not shown)",[question titles not shown],1494,137,covered by step 1 (prepared / other.unclear)

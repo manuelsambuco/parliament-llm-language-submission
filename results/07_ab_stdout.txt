@@ -1,0 +1,70 @@
+# tool: Claude Code on the web (CLI 2.1.334); model: claude-opus-5-5 (configured and last served, per get_session; effort high); script: src/15_codebook_v1_ab.py (stdout)
+Check A. Recomputed codebook label differs from speech_type: 0 of 12436 speeches
+Check B. Codebook rows whose speech count differs from results/03_codebook_rows.csv: 0 (rows compared: 23)
+Pool (rows before -> after, reason):
+  role = deputy: 12436 -> 12436
+  half = derivation: 12436 -> 5965
+  period = pre: 5965 -> 3085
+  n_tokens >= 150: 3085 -> 3085
+  labelled prepared or spontaneous (procedural and other.unclear are in no stratum): 3085 -> 2704
+Pre-registered N_h equal results/03_hand_label_strata.csv: True ({'row_2.6': 538, 'row_2.7': 378, 'other_spontaneous': 114, 'prepared': 1674})
+Check against results/06_label_changes_hand_label_sets.csv (v1 domain = n - n_other_unclear_in_v1):
+  pool (derivation, pre, >= 150 tokens row_2.6            n  538  in v1 domain  538  equal: True
+  pool (derivation, pre, >= 150 tokens row_2.7            n  378  in v1 domain  378  equal: True
+  pool (derivation, pre, >= 150 tokens other_spontaneous  n  114  in v1 domain    5  equal: True
+  pool (derivation, pre, >= 150 tokens prepared           n 1674  in v1 domain 1674  equal: True
+  part 1 (speeches 1-50)               row_2.6            n   12  in v1 domain   12  equal: True
+  part 1 (speeches 1-50)               row_2.7            n   12  in v1 domain   12  equal: True
+  part 1 (speeches 1-50)               other_spontaneous  n   13  in v1 domain    1  equal: True
+  part 1 (speeches 1-50)               prepared           n   13  in v1 domain   13  equal: True
+  part 2 rows 1-20 (speeches 51-70)    row_2.6            n    5  in v1 domain    5  equal: True
+  part 2 rows 1-20 (speeches 51-70)    row_2.7            n    5  in v1 domain    5  equal: True
+  part 2 rows 1-20 (speeches 51-70)    other_spontaneous  n    5  in v1 domain    0  equal: True
+  part 2 rows 1-20 (speeches 51-70)    prepared           n    5  in v1 domain    5  equal: True
+  part 2 rows 21-50 (speeches 71-100)  row_2.6            n    7  in v1 domain    7  equal: True
+  part 2 rows 21-50 (speeches 71-100)  row_2.7            n    7  in v1 domain    7  equal: True
+  part 2 rows 21-50 (speeches 71-100)  other_spontaneous  n    8  in v1 domain    0  equal: True
+  part 2 rows 21-50 (speeches 71-100)  prepared           n    8  in v1 domain    8  equal: True
+  round 2 (50)                         row_2.6            n   14  in v1 domain   14  equal: True
+  round 2 (50)                         row_2.7            n    9  in v1 domain    9  equal: True
+  round 2 (50)                         other_spontaneous  n    2  in v1 domain    1  equal: True
+  round 2 (50)                         prepared           n   25  in v1 domain   25  equal: True
+Known v1 domain sizes (post-strata): {'row_2.6': 538, 'row_2.7': 378, 'other_spontaneous': 5, 'prepared': 1674}
+Read labels/hand_labels_50.csv: 50 rows; speech_id order equals the draw: True
+Read labels/hand_labels_50_part2.csv: 50 rows; speech_id order equals the draw: True
+Read labels/hand_labels_round2.csv: 50 rows; speech_id order equals the draw: True
+FPC frame, first round (100): v0.2 {'row_2.6': 538, 'row_2.7': 378, 'other_spontaneous': 114, 'prepared': 1674}; v1 {'row_2.6': 538, 'row_2.7': 378, 'other_spontaneous': 5, 'prepared': 1674}
+FPC frame, combined (part 2 rows 21-50 + round 2, 80): v0.2 {'row_2.6': 521, 'row_2.7': 361, 'other_spontaneous': 96, 'prepared': 1656}; v1 {'row_2.6': 521, 'row_2.7': 361, 'other_spontaneous': 4, 'prepared': 1656}
+FPC frame, round 2 alone (50): v0.2 {'row_2.6': 514, 'row_2.7': 354, 'other_spontaneous': 88, 'prepared': 1648}; v1 {'row_2.6': 514, 'row_2.7': 354, 'other_spontaneous': 4, 'prepared': 1648}
+A1 first round (100): restrict to the v1 domain (v1 labels prepared or spontaneous): 100 -> 75
+  row_2.6: in domain 24, agree 18
+  row_2.7: in domain 24, agree 11
+  other_spontaneous: in domain 1, agree 1
+  prepared: in domain 26, agree 17
+  v1 rule label prepared: 0.654 (SE 0.0944)
+  v1 rule label spontaneous: 0.632 (SE 0.0660); variance not estimable (n = 1) in: other_spontaneous
+  overall (v1 domain): 0.646 (SE 0.0653); variance not estimable (n = 1) in: other_spontaneous
+A2 round 2 alone (50): restrict to the v1 domain (v1 labels prepared or spontaneous): 50 -> 49
+  row_2.6: in domain 14, agree 9
+  row_2.7: in domain 9, agree 4
+  other_spontaneous: in domain 1, agree 1
+  prepared: in domain 25, agree 15
+  v1 rule label prepared: 0.600 (SE 0.0992)
+  v1 rule label spontaneous: 0.563 (SE 0.1045); variance not estimable (n = 1) in: other_spontaneous
+  overall (v1 domain): 0.587 (SE 0.0740); variance not estimable (n = 1) in: other_spontaneous
+Cross-check: A1 rows 2.6, 2.7, prepared equal results/04_hand_label_agreement.csv: True
+Part B, combined (part 2 rows 21-50 + round 2, 80): n_h = [21, 16, 10, 33]; Manuel prepared = [1, 5, 4, 18]; v1 domain = [21, 16, 1, 33]
+  v0.2                                     all three        a 0.5455 b 0.1838 a-b 0.3616 (SE 0.1016); boot a-b <= 0: 1/2000
+  v1                                       all three        a 0.5455 b 0.1561 a-b 0.3894 (SE 0.1032); boot a-b <= 0: 0/2000; variance not estimable: ['other_spontaneous']
+  v1, comparison: estimated domain size    all three        a 0.5455 b 0.1550 a-b 0.3905 (SE 0.1030); boot a-b <= 0: 0/2000
+  v0.2                                     without row 2.7  a 0.5455 b 0.1092 a-b 0.4362 (SE 0.0990); boot a-b <= 0: 0/2000
+  v1                                       without row 2.7  a 0.5455 b 0.0472 a-b 0.4983 (SE 0.0986); boot a-b <= 0: 0/2000; variance not estimable: ['other_spontaneous']
+  v1, comparison: estimated domain size    without row 2.7  a 0.5455 b 0.0466 a-b 0.4988 (SE 0.0984); boot a-b <= 0: 0/2000
+Part B, round 2 alone (50): n_h = [14, 9, 2, 25]; Manuel prepared = [1, 2, 0, 15]; v1 domain = [14, 9, 1, 25]
+  v0.2                                     all three        a 0.6000 b 0.1189 a-b 0.4811 (SE 0.1185); boot a-b <= 0: 0/2000
+  v1                                       all three        a 0.6000 b 0.1329 a-b 0.4671 (SE 0.1228); boot a-b <= 0: 0/2000; variance not estimable: ['other_spontaneous']
+  v1, comparison: estimated domain size    all three        a 0.6000 b 0.1258 a-b 0.4742 (SE 0.1208); boot a-b <= 0: 0/2000
+  v0.2                                     without row 2.7  a 0.6000 b 0.0589 a-b 0.5411 (SE 0.1150); boot a-b <= 0: 0/2000
+  v1                                       without row 2.7  a 0.6000 b 0.0708 a-b 0.5292 (SE 0.1213); boot a-b <= 0: 0/2000; variance not estimable: ['other_spontaneous']
+  v1, comparison: estimated domain size    without row 2.7  a 0.6000 b 0.0646 a-b 0.5354 (SE 0.1181); boot a-b <= 0: 0/2000
+Wrote results/07_v1_agreement.csv, 07_v1_agreement_counts.csv, 07_ab.csv, 07_ab_strata.csv, 07_ab_report.md

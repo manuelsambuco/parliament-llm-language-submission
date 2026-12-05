@@ -1,0 +1,17 @@
+# tool: Claude Code on the web; model: claude-opus-5-5 (advisor session, 5 Dec 2026); script: src/29_hand_check_sample.py; the 15 speeches drawn for the hand check, no text and no names
+check_no,speech_id,sitting_id,sitting_date,period,agenda_id,agenda_type,role,speech_type,n_tokens,n_stage_directions,url
+1,18-0628-0021,18-0628,2022-01-17,pre,A002,debate on an item,deputy,prepared,2156,1,https://documenti.camera.it/leg18/resoconti/assemblea/html/sed0628/stenografico.htm
+2,18-0443-0191,18-0443,2020-12-18,pre,A003,debate on an item,deputy,prepared,282,0,https://documenti.camera.it/leg18/resoconti/assemblea/html/sed0443/stenografico.htm
+3,18-0693-0017,18-0693,2022-05-13,pre,A002,questions (interpellanze / interrogazioni),deputy,other.unclear,407,0,https://documenti.camera.it/leg18/resoconti/assemblea/html/sed0693/stenografico.htm
+4,18-0310-0162,18-0310,2020-02-24,pre,A010,debate on an item,deputy,prepared,563,3,https://documenti.camera.it/leg18/resoconti/assemblea/html/sed0310/stenografico.htm
+5,18-0528-0052,18-0528,2021-06-22,pre,A005,"order of business, points of order, minutes",deputy,procedural,273,1,https://documenti.camera.it/leg18/resoconti/assemblea/html/sed0528/stenografico.htm
+6,19-0068-0286,19-0068,2023-03-14,ramp,A012,end-of-sitting interventions,deputy,prepared,289,2,https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0068/stenografico.htm
+7,19-0072-0133,19-0072,2023-03-21,ramp,A008,debate on an item,deputy,spontaneous,291,1,https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0072/stenografico.htm
+8,19-0323-0136,19-0323,2024-07-11,ramp,A007,debate on an item,deputy,spontaneous,562,1,https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0323/stenografico.htm
+9,19-0100-0091,19-0100,2023-05-09,ramp,A004,debate on an item,deputy,prepared,1371,1,https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0100/stenografico.htm
+10,19-0366-0123,19-0366,2024-10-16,ramp,A009,questions (interpellanze / interrogazioni),deputy,prepared,217,1,https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0366/stenografico.htm
+11,19-0519-0149,19-0519,2025-07-29,late,A011,debate on an item,deputy,spontaneous,185,1,https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0519/stenografico.htm
+12,19-0684-0111,19-0684,2026-07-01,late,A004,debate on an item,deputy,prepared,1406,1,https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0684/stenografico.htm
+13,19-0409-0262,19-0409,2025-01-15,late,A004,debate on an item,deputy,spontaneous,224,2,https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0409/stenografico.htm
+14,19-0684-0177,19-0684,2026-07-01,late,A007,questions (interpellanze / interrogazioni),deputy,other.unclear,308,0,https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0684/stenografico.htm
+15,19-0461-0162,19-0461,2025-04-02,late,A009,questions (interpellanze / interrogazioni),deputy,prepared,249,0,https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0461/stenografico.htm

@@ -1,0 +1,26 @@
+# tool: Claude Code on the web (CLI 2.1.333); model: claude-opus-5-5 (configured and last served, per get_session; effort high); script: src/11_disagreement_review.py (stdout)
+Check A. Recomputed codebook label differs from speech_type: 0 of 12436 speeches
+Check B. Codebook rows whose speech count differs from results/03_codebook_rows.csv: 0 (rows compared: 23)
+Pool (rows before -> after, reason):
+  role = deputy: 12436 -> 12436
+  half = derivation: 12436 -> 5965
+  period = pre: 5965 -> 3085
+  n_tokens >= 150: 3085 -> 3085
+  labelled prepared or spontaneous (procedural and other.unclear are in no stratum): 3085 -> 2704
+Label files read: 100 speeches; text in the label file equal to speeches.csv: 100 of 100
+Disagreements recomputed: 43; equal to results/04_hand_label_disagreements.csv (id, part, row, rule label, Manuel label, order): True
+Rows: 43; under question items: 17 (question titles there: 17, all left empty); other rows with an empty phase heading: 1
+Rows per codebook row x Manuel label (in file order):
+  step 1 (prepared) | rule prepared | Manuel spontaneous: 2
+  step 1 (spontaneous) | rule spontaneous | Manuel other.unclear: 2
+  step 1 (spontaneous) | rule spontaneous | Manuel prepared: 13
+  2.1 | rule prepared | Manuel other.unclear: 1
+  2.1 | rule prepared | Manuel spontaneous: 3
+  2.2 | rule prepared | Manuel spontaneous: 2
+  2.6 | rule spontaneous | Manuel other.unclear: 1
+  2.6 | rule spontaneous | Manuel prepared: 5
+  2.7 | rule spontaneous | Manuel other.unclear: 2
+  2.7 | rule spontaneous | Manuel prepared: 11
+  step 3 (end-of-sitting interventions) | rule prepared | Manuel other.unclear: 1
+Rows per file: {'hand_labels_50.csv': 20, 'hand_labels_50_part2.csv': 23}
+Wrote labels/disagreements_review.csv: 43 rows, columns ['speech_id', 'file', 'row_in_file', 'codebook_row', 'rule_label', 'manuel_label', 'phase_heading', 'text', 'decision', 'note']; BOM: True; separator ';'; read back equal: True; decision / note empty: True

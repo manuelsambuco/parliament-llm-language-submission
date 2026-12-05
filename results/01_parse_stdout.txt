@@ -1,0 +1,135 @@
+# tool: Claude Code on the web (CLI 2.1.326); model: claude-opus-5-5 (configured and last served, per get_session); script: src/02_parse_sample.py (stdout, run with RDF_DIR set to a scratch folder holding seduta-19.rdf.zip)
+Stage directions, before removal (italic segments opening with '('):
+  segments: 827; first words matching a speaker-name token, masked: 0
+  first word | segments: Applausi 672; Commenti 34; Vedi 30; Segue 15; Proteste 13; Ulteriori 11; È 8; I 5; ore 5; Generali 4; L'intera 3; Nuova 3; Prolungati 3; Vivi 3; Gli 2; Il 2; Vive 2; vedi 2; All'ingresso 1; Alla 1; Così 1; Deputati 1; La 1; Pros 1; Si 1; Una 1; commenti 1; da 1
+  segments with '(' not closed inside the same italics: 45
+  italic segments starting with ')', not removed by the rule: 8
+  plain-text tokens between an unclosed italic '(' and its closing italics, left in text: 62
+Stage directions, after removal of the whole span '(' ... matching ')':
+  spans with no matching ')' before the end of the paragraph (removed to the end): 1, tokens removed in them: 23
+  leftovers: italic segments starting with ')' still in text: 0; italic segments starting with '(' still in text: 0
+  plain-text brackets starting with a stage word (kept in text): 1: first word 'Segue' in 19-0004
+Sittings parsed: 10; turns: 1046
+  sitting_id=18-0236, date_list_page=2019-10-10, date_in_report=2019-10-10, n_turns=119, n_intervento_paragraphs=119, n_distinct_speakers_all=31, n_distinct_speakers_excl_presidente=30, n_presidente_turns=64, n_turns_no_bracket_label=77, n_turns_no_bracket_label_excl_presidente=13, n_turns_italic_role=12, n_turns_no_link=0, n_turns_no_valid_idpersona=1, n_tokens=25670, n_stage_directions=95, n_tokens_stage_directions=848, n_resume_after_short_presidente=18, n_orphan_continuation_paragraphs=0
+  sitting_id=18-0291, date_list_page=2020-01-20, date_in_report=2020-01-20, n_turns=33, n_intervento_paragraphs=33, n_distinct_speakers_all=14, n_distinct_speakers_excl_presidente=13, n_presidente_turns=20, n_turns_no_bracket_label=23, n_turns_no_bracket_label_excl_presidente=3, n_turns_italic_role=3, n_turns_no_link=0, n_turns_no_valid_idpersona=0, n_tokens=16464, n_stage_directions=8, n_tokens_stage_directions=70, n_resume_after_short_presidente=0, n_orphan_continuation_paragraphs=0
+  sitting_id=18-0314, date_list_page=2020-03-03, date_in_report=2020-03-03, n_turns=85, n_intervento_paragraphs=85, n_distinct_speakers_all=35, n_distinct_speakers_excl_presidente=33, n_presidente_turns=46, n_turns_no_bracket_label=50, n_turns_no_bracket_label_excl_presidente=4, n_turns_italic_role=4, n_turns_no_link=0, n_turns_no_valid_idpersona=0, n_tokens=37618, n_stage_directions=41, n_tokens_stage_directions=409, n_resume_after_short_presidente=3, n_orphan_continuation_paragraphs=0
+  sitting_id=18-0455, date_list_page=2021-01-22, date_in_report=2021-01-22, n_turns=54, n_intervento_paragraphs=54, n_distinct_speakers_all=13, n_distinct_speakers_excl_presidente=12, n_presidente_turns=31, n_turns_no_bracket_label=39, n_turns_no_bracket_label_excl_presidente=8, n_turns_italic_role=8, n_turns_no_link=0, n_turns_no_valid_idpersona=0, n_tokens=14191, n_stage_directions=14, n_tokens_stage_directions=75, n_resume_after_short_presidente=0, n_orphan_continuation_paragraphs=0
+  sitting_id=18-0551, date_list_page=2021-08-01, date_in_report=2021-08-01, n_turns=380, n_intervento_paragraphs=380, n_distinct_speakers_all=61, n_distinct_speakers_excl_presidente=59, n_presidente_turns=196, n_turns_no_bracket_label=211, n_turns_no_bracket_label_excl_presidente=15, n_turns_italic_role=14, n_turns_no_link=0, n_turns_no_valid_idpersona=0, n_tokens=57971, n_stage_directions=165, n_tokens_stage_directions=1385, n_resume_after_short_presidente=82, n_orphan_continuation_paragraphs=0
+  sitting_id=19-0001, date_list_page=2022-10-13, date_in_report=2022-10-13, n_turns=21, n_intervento_paragraphs=21, n_distinct_speakers_all=2, n_distinct_speakers_excl_presidente=0, n_presidente_turns=21, n_turns_no_bracket_label=21, n_turns_no_bracket_label_excl_presidente=0, n_turns_italic_role=0, n_turns_no_link=0, n_turns_no_valid_idpersona=0, n_tokens=8783, n_stage_directions=46, n_tokens_stage_directions=254, n_resume_after_short_presidente=0, n_orphan_continuation_paragraphs=0
+  sitting_id=19-0004, date_list_page=2022-10-25, date_in_report=2022-10-25, n_turns=187, n_intervento_paragraphs=187, n_distinct_speakers_all=51, n_distinct_speakers_excl_presidente=50, n_presidente_turns=96, n_turns_no_bracket_label=100, n_turns_no_bracket_label_excl_presidente=4, n_turns_italic_role=3, n_turns_no_link=0, n_turns_no_valid_idpersona=0, n_tokens=59722, n_stage_directions=379, n_tokens_stage_directions=6275, n_resume_after_short_presidente=36, n_orphan_continuation_paragraphs=0
+  sitting_id=19-0005, date_list_page=2022-10-26, date_in_report=2022-10-26, n_turns=14, n_intervento_paragraphs=14, n_distinct_speakers_all=4, n_distinct_speakers_excl_presidente=2, n_presidente_turns=12, n_turns_no_bracket_label=13, n_turns_no_bracket_label_excl_presidente=1, n_turns_italic_role=1, n_turns_no_link=0, n_turns_no_valid_idpersona=0, n_tokens=2271, n_stage_directions=8, n_tokens_stage_directions=46, n_resume_after_short_presidente=0, n_orphan_continuation_paragraphs=0
+  sitting_id=19-0006, date_list_page=2022-11-07, date_in_report=2022-11-07, n_turns=14, n_intervento_paragraphs=14, n_distinct_speakers_all=2, n_distinct_speakers_excl_presidente=1, n_presidente_turns=13, n_turns_no_bracket_label=14, n_turns_no_bracket_label_excl_presidente=1, n_turns_italic_role=1, n_turns_no_link=0, n_turns_no_valid_idpersona=0, n_tokens=1743, n_stage_directions=5, n_tokens_stage_directions=34, n_resume_after_short_presidente=0, n_orphan_continuation_paragraphs=0
+  sitting_id=19-0015, date_list_page=2022-11-29, date_in_report=2022-11-29, n_turns=139, n_intervento_paragraphs=139, n_distinct_speakers_all=49, n_distinct_speakers_excl_presidente=47, n_presidente_turns=77, n_turns_no_bracket_label=84, n_turns_no_bracket_label_excl_presidente=7, n_turns_italic_role=6, n_turns_no_link=0, n_turns_no_valid_idpersona=0, n_tokens=51956, n_stage_directions=69, n_tokens_stage_directions=562, n_resume_after_short_presidente=10, n_orphan_continuation_paragraphs=0
+Sittings whose list-page date differs from the date in the report: 0 []
+Turns whose link legislature differs from the sitting legislature: 0
+Turns with no idPersona in the link: 1
+Turns whose idPersona is not numeric (set to missing): 1; distinct values: ['xxx']; by sitting: {'18-0236': 1}; of these PRESIDENTE: 0
+One-word speaker anchors: PRESIDENTE=576, other=1
+PRESIDENTE turns with a bracket label: 0
+Distinct persons behind PRESIDENTE turns: 8; of these also speaking as non-PRESIDENTE in the sample: 3
+Label kinds: {'none': 580, 'italic': 52, 'bracket': 414}
+Identity check:
+  distinct speaker keys: 220; distinct normalised names: 220
+  names seen in both legislatures: 15; of these with the same idPersona in both: 15
+  idPersona values seen in both legislatures: 15
+  keys with >1 normalised name: 0; names with >1 key: 0
+  link pattern: //documenti.camera.it/apps/commonServices/getDocumento.ashx?sezione=deputati&tipoDoc=schedaDeputato&idLegislatura=<NN>&idPersona=<ID>&webType=Normale
+
+Bracket labels (label | turns | proposed class):
+  FDI | 141 | group
+  M5S | 56 | group
+  PD-IDP | 30 | group
+  MISTO-L'A.C'È | 27 | group
+  FI | 23 | group
+  LEGA | 22 | group
+  PD | 19 | group
+  IV | 17 | group
+  MISTO | 12 | group
+  MISTO-AVS | 12 | group
+  FI-PPE | 11 | group
+  A-IV-RE | 9 | group
+  M-NM(N-C-U-I)-M | 7 | group
+  AVS | 6 | group
+  LEU | 4 | group
+  MISTO-+EUROPA | 4 | group
+  MISTO-A-+E-RI | 3 | group
+  M-NI-USEI-C!-AC | 2 | group
+  MISTO-CD-RI-+E | 2 | group
+  MISTO-MIN.LING. | 2 | group
+  CI | 1 | group
+  MISTO-+E-CD | 1 | group
+  MISTO-MAIE | 1 | group
+  MISTO-NCI-USEI | 1 | group
+  NM(N-C-U-I)-M | 1 | group
+
+Italic role labels after a comma, not in brackets (label | turns | proposed class):
+  Sottosegretaria di Stato per l'Economia e le finanze | 8 | government
+  Relatore per la maggioranza | 5 | role
+  Segretario | 5 | role
+  Relatrice per la maggioranza | 4 | role
+  Sottosegretario di Stato per l'Ambiente e la tutela del territorio e del mare | 4 | government
+  Sottosegretario di Stato per la Giustizia | 4 | government
+  Presidente del Consiglio dei Ministri | 3 | government
+  Relatore | 3 | role
+  Segretaria | 3 | role
+  Sottosegretario di Stato per il Lavoro e le politiche sociali | 3 | government
+  Ministro per i Rapporti con il Parlamento | 2 | government
+  Sottosegretaria di Stato per lo Sviluppo economico | 2 | government
+  Ministra per le Pari opportunità e la famiglia | 1 | government
+  Ministro per le Politiche giovanili e lo sport | 1 | government
+  Relatrice di minoranza | 1 | role
+  Sottosegretaria di Stato per gli Affari esteri e la cooperazione internazionale | 1 | government
+  Sottosegretaria di Stato per l'Istruzione | 1 | government
+  Sottosegretario di Stato per l'Economia e le finanze | 1 | government
+
+Phase headings (p.sottotitolo), normalised: text before ' - ', brackets removed (heading | turns | sittings):
+  Discussione sulle linee generali | 319 | 4
+  (no phase heading) | 275 | 10
+  Discussione | 178 | 2
+  Esame di questioni pregiudiziali di costituzionalità | 91 | 1
+  Dichiarazioni di voto | 49 | 1
+  Ripresa discussione sulle linee generali | 23 | 1
+  Repliche | 22 | 3
+  Replica e parere del Governo | 19 | 1
+  Chiarimenti in ordine alla disponibilità di risorse per il completamento dei lavori di riammodernamento e potenziamento delle linee della rete Ferrovie del Sud Est, anche con riferimento alle principali stazioni interessate | 7 | 1
+  Iniziative a sostegno dei centri di riparazione e riuso di beni idonei al riutilizzo, alla luce del recepimento delle norme europee in materia di economia circolare | 6 | 1
+  Iniziative di competenza in ordine ai recenti, ripetuti episodi di risse tra adolescenti, anche in relazione alle limitazioni conseguenti alle misure per il contrasto della pandemia | 6 | 1
+  Iniziative per il rilancio di Corneliani SpA e intendimenti in ordine a un eventuale ingresso nel capitale sociale dell'azienda tramite Invitalia | 6 | 1
+  Iniziative per un'efficace attività di prevenzione della diffusione della pandemia da COVID-19 con riguardo all'attività di colf e badanti | 6 | 1
+  Iniziative volte a prevedere un servizio di assistenza psicologica in relazione all'emergenza da COVID-19, anche attraverso la riattivazione del numero verde di assistenza da remoto | 6 | 1
+  Intendimenti in ordine a un eventuale impiego in Italia dell'anticorpo monoclonale prodotto dall'azienda farmaceutica Eli Lilly per la cura dei pazienti affetti da COVID-19 | 6 | 1
+  Votazioni | 5 | 1
+  Replica del Presidente del Consiglio dei Ministri | 4 | 1
+  Intervento del Governo | 3 | 1
+  Posizione della questione di fiducia | 3 | 1
+  Primo scrutinio | 2 | 1
+  Quarto scrutinio | 2 | 1
+  Secondo scrutinio | 2 | 1
+  Terzo scrutinio | 2 | 1
+  Annunzio di questioni pregiudiziali | 1 | 1
+  Annunzio di risoluzioni | 1 | 1
+  Esame degli articoli | 1 | 1
+  Votazione | 1 | 1
+Distinct raw phase headings: 33; distinct agenda headings (p.titolo) with >=1 turn: 58 (distinct texts across sittings); agenda items (sitting, agenda_id) with >=1 turn: 98
+Turns with no agenda heading: 24
+Adjacent turns with the same heading text but a different agenda_id: 0
+Speaker turn -> PRESIDENTE turn under 30 tokens -> same speaker (same agenda and phase heading; not merged): 149
+
+RDF dump seduta-19.rdf.zip: size 707376 bytes; SHA-256 661195976e391eb18c95218ca806bc46e7f89e2da6b0b57faf29071f56139b5d
+  download (from data/derived/download_log.csv): 2026-11-17T11:46:31+00:00 UTC, HTTP 200, 707376 bytes, https://dati.camera.it/ocd/dump/seduta-19.rdf.zip
+  1 file(s): [('seduta-19.rdf', 12596599)]
+  format: N-Triples; triples: 73741; unparsed non-empty lines: 0
+  http://purl.org/dc/elements/1.1/relation | 8652 | literal max chars: 177
+  http://dati.camera.it/ocd/rif_organo | 8343 | literal max chars: -
+  http://purl.org/dc/elements/1.1/title | 8018 | literal max chars: 42
+  http://purl.org/dc/elements/1.1/date | 8017 | literal max chars: 8
+  http://dati.camera.it/ocd/rif_leg | 8017 | literal max chars: -
+  http://www.w3.org/1999/02/22-rdf-syntax-ns#type | 8016 | literal max chars: -
+  http://www.w3.org/2000/01/rdf-schema#label | 8015 | literal max chars: 42
+  http://lod.xdams.org/ontologies/ods/modified | 8015 | literal max chars: 20
+  http://dati.camera.it/ocd/rif_bollettino | 7378 | literal max chars: -
+  http://purl.org/dc/elements/1.1/identifier | 636 | literal max chars: 3
+  http://dati.camera.it/ocd/rif_assemblea | 634 | literal max chars: -
+  literals: 41353; longest: 177 chars; longer than 1,000 chars: 0
+  object resource types: [('<http://dati.camera.it/ocd/organo.rdf/oN_N>', 8187), ('<http://dati.camera.it/ocd/legislatura.rdf/repubblica_N>', 8017), ('<http://dati.camera.it/ocd/seduta>', 8016), ('<http://dati.camera.it/ocd/bollettino.rdf/B_N_N>', 7378), ('<http://dati.camera.it/ocd/assemblea.rdf/aN>', 634), ('<http://dati.camera.it/ocd/organo.rdf/oN_null>', 156)]
+  objects pointing to persona/deputato resources: 0
